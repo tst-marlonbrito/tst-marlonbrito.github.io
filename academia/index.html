@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Academia 4.0 — Inclusão Digital e Segurança na Internet | Marlon Myaggy</title>
+    <meta name="description"
+        content="Academia 4.0: curso online gratuito de 45 horas, Inclusão Digital e Segurança na Internet. Videoaulas, apostilas ilustradas com áudio, exercícios e certificado com QR Code verificável." />
+    <link rel="canonical" href="https://tst-marlonbrito.github.io/academia/" />
+
+    <!-- Ícones e app instalável (PWA) -->
+    <link rel="icon" href="/static/icons/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/static/icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/static/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="/static/manifest.webmanifest" />
+    <meta name="theme-color" content="#06231b" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Marlon Myaggy" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="application-name" content="Marlon Myaggy" />
+
+    <!-- Social (Open Graph / Twitter) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Academia 4.0" />
+    <meta property="og:description"
+        content="Portfólio profissional com entregas reais em SST e desenvolvimento." />
+    <meta property="og:url" content="https://tst-marlonbrito.github.io/academia/" />
+    <meta property="og:image" content="https://tst-marlonbrito.github.io/static/images/og-cover.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Academia 4.0" />
+    <meta name="twitter:description"
+        content="Portfólio profissional com entregas reais em SST e desenvolvimento." />
+    <meta name="twitter:image" content="https://tst-marlonbrito.github.io/static/images/og-cover.jpg" />
+
+    <!-- Tipografia própria (Lora + Inter), servida pelo próprio site: rápida e sem depender de terceiros -->
+    <link rel="preload" href="/static/fonts/site/Inter-Regular.woff" as="font" type="font/woff" crossorigin />
+    <link rel="preload" href="/static/fonts/site/Lora-Variable.woff" as="font" type="font/woff" crossorigin />
+
+    <!-- CSS externo (opcional). Se não existir, o bloco <style> abaixo garante o visual. -->
+    <link rel="stylesheet" href="/static/css/main.css?v=p1" />
+
+    
+<style>
+  /* ---------- Academia 4.0: vitrine estilo catálogo de streaming ---------- */
+  .ac-banner {
+    position: relative; overflow: hidden; isolation: isolate;
+    border: 1px solid var(--linha); border-radius: calc(var(--raio) + 6px);
+    min-height: clamp(520px, 72vh, 680px);
+    display: flex; align-items: flex-end;
+    padding: clamp(1.4rem, 5vw, 3.4rem);
+    background:
+      radial-gradient(900px 520px at 78% 30%, rgba(217, 180, 90, .20), transparent 62%),
+      radial-gradient(700px 600px at 95% 100%, rgba(15, 75, 58, .85), transparent 65%),
+      linear-gradient(135deg, var(--v-850) 0%, var(--v-925) 55%, #020b08 100%);
+    box-shadow: var(--sombra);
+  }
+  .ac-arte { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+  .ac-arte .ac-escudo {
+    position: absolute; right: -4%; top: 50%; transform: translateY(-52%);
+    width: min(56%, 560px); opacity: .17; filter: saturate(.9) drop-shadow(0 30px 60px rgba(0,0,0,.6));
+  }
+  .ac-arte svg { position: absolute; right: 3%; top: 50%; transform: translateY(-50%); width: min(36%, 400px); height: auto; opacity: .95; }
+  .ac-banner::after {           /* escurece a base e a esquerda, como uma capa de filme */
+    content: ""; position: absolute; inset: 0; z-index: -1;
+    background:
+      linear-gradient(90deg, rgba(3, 14, 10, .94) 0%, rgba(3, 14, 10, .72) 42%, rgba(3, 14, 10, .05) 75%),
+      linear-gradient(0deg, rgba(3, 14, 10, .95) 0%, transparent 45%);
+  }
+  .ac-conteudo { max-width: min(640px, 60%); }
+  .ac-selo {
+    display: inline-flex; align-items: center; gap: .55rem; margin: 0 0 1rem;
+    font-weight: 700; font-size: .74rem; letter-spacing: .34em; text-transform: uppercase; color: var(--ouro-claro);
+  }
+  .ac-selo img { width: 26px; height: auto; }
+  .ac-titulo {
+    margin: 0 0 .7rem; font-family: var(--serif); font-weight: 700;
+    font-size: clamp(2.3rem, 5.2vw, 3.7rem); line-height: 1.04; letter-spacing: -.02em;
+    background: linear-gradient(180deg, #fbf4dc 0%, var(--ouro-claro) 55%, var(--ouro) 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    text-shadow: none; filter: drop-shadow(0 6px 18px rgba(0,0,0,.55));
+  }
+  .ac-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem .9rem; margin: 0 0 1rem; font-size: .92rem; color: var(--texto); }
+  .ac-meta .ac-destaque { color: #7fe0a6; font-weight: 700; }
+  .ac-meta .ac-caixa { border: 1px solid var(--linha-forte); border-radius: 4px; padding: 0 .4rem; font-size: .8rem; color: var(--creme); }
+  .ac-sinopse { color: var(--texto-suave); font-size: clamp(1rem, 1.25vw, 1.1rem); line-height: 1.7; margin: 0 0 1.5rem; max-width: 58ch; }
+  .ac-acoes { display: flex; flex-wrap: wrap; gap: .7rem; }
+  .ac-btn-play { display: inline-flex; align-items: center; gap: .55rem; font-size: 1.05rem; padding: .85rem 1.5rem; }
+  .ac-btn-play svg { width: 18px; height: 18px; fill: currentColor; }
+
+  .ac-secao { padding: clamp(2rem, 5vw, 3.2rem) 0 0; }
+  .ac-secao > h2 { font-size: clamp(1.35rem, 2.4vw, 1.8rem); margin: 0 0 .3rem; }
+  .ac-secao > p.ac-sub { color: var(--texto-suave); margin: 0 0 1.2rem; }
+
+  /* fileira horizontal de módulos (número grande ao lado do cartão) */
+  .ac-fileira {
+    display: grid; grid-auto-flow: column; grid-auto-columns: minmax(270px, 1fr);
+    gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; padding: .4rem .2rem 1.1rem;
+    scrollbar-width: thin; scrollbar-color: var(--ouro-escuro) transparent;
+  }
+  @media (min-width: 1100px) { .ac-fileira { grid-auto-columns: calc((100% - 3rem) / 4); } }
+  .ac-modulo {
+    scroll-snap-align: start; position: relative; display: grid; grid-template-columns: auto 1fr; align-items: stretch;
+    min-height: 190px;
+  }
+  .ac-num {
+    font-family: var(--serif); font-weight: 700; font-size: 7.2rem; line-height: .8; align-self: end;
+    color: transparent; -webkit-text-stroke: 2px var(--ouro); margin-right: -.9rem; z-index: 0; opacity: .9;
+  }
+  .ac-modulo-card {
+    position: relative; z-index: 1; display: flex; flex-direction: column; gap: .35rem;
+    padding: 1rem 1.05rem; border: 1px solid var(--linha); border-radius: var(--raio);
+    background: linear-gradient(160deg, var(--v-800), var(--v-925)); box-shadow: var(--sombra-leve);
+  }
+  .ac-modulo-card small { font-weight: 700; font-size: .7rem; letter-spacing: .26em; text-transform: uppercase; color: var(--ouro); }
+  .ac-modulo-card h3 { margin: 0; font-size: 1.08rem; line-height: 1.3; }
+  .ac-modulo-card p { margin: 0; color: var(--texto-suave); font-size: .9rem; line-height: 1.55; }
+  .ac-modulo-card .ac-horas { margin-top: auto; color: var(--ouro-claro); font-weight: 600; font-size: .85rem; }
+
+  .ac-grade { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+  @media (max-width: 900px) { .ac-grade { grid-template-columns: 1fr; } }
+  .ac-item {
+    padding: 1.3rem 1.3rem 1.2rem; border: 1px solid var(--linha); border-radius: var(--raio);
+    background: var(--superficie); box-shadow: var(--sombra-leve);
+  }
+  .ac-item svg { width: 38px; height: 38px; fill: none; stroke: var(--ouro); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; margin-bottom: .6rem; }
+  .ac-item h3 { margin: 0 0 .35rem; font-size: 1.1rem; }
+  .ac-item p { margin: 0; color: var(--texto-suave); font-size: .94rem; line-height: 1.6; }
+
+  .ac-duas { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  @media (max-width: 900px) { .ac-duas { grid-template-columns: 1fr; } }
+  .ac-lista { list-style: none; margin: 0; padding: 0; display: grid; gap: .65rem; }
+  .ac-lista li { position: relative; padding-left: 1.6rem; color: var(--texto); line-height: 1.55; }
+  .ac-lista li::before { content: ""; position: absolute; left: .2rem; top: .5rem; width: 7px; height: 7px; transform: rotate(45deg); background: var(--ouro); }
+
+  .ac-numeros { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .8rem; margin: 0; }
+  @media (max-width: 700px) { .ac-numeros { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .ac-numeros div { text-align: center; padding: 1rem .6rem; border: 1px solid var(--linha); border-radius: var(--raio); background: var(--superficie); }
+  .ac-numeros dt { font-family: var(--serif); font-weight: 700; font-size: 2rem; line-height: 1.1; color: var(--ouro-claro); }
+  .ac-numeros dd { margin: .2rem 0 0; color: var(--texto-suave); font-size: .86rem; }
+
+  .ac-breve {
+    display: grid; grid-template-columns: auto 1fr auto; gap: 1rem 1.3rem; align-items: center;
+    padding: 1.2rem 1.4rem; border: 1px dashed var(--linha-forte); border-radius: var(--raio); background: rgba(255,255,255,.02);
+  }
+  .ac-breve .ac-caixa { justify-self: start; border: 1px solid var(--linha-forte); border-radius: 999px; padding: .2rem .7rem; font-size: .76rem; letter-spacing: .18em; text-transform: uppercase; color: var(--ouro-claro); white-space: nowrap; }
+  .ac-breve h3 { margin: 0 0 .2rem; font-size: 1.1rem; }
+  .ac-breve p { margin: 0; color: var(--texto-suave); font-size: .92rem; }
+  @media (max-width: 700px) { .ac-breve { grid-template-columns: 1fr; } }
+
+  .ac-final { margin-top: clamp(2rem, 5vw, 3rem); text-align: center; }
+  .ac-final .faixa-premium { justify-content: center; text-align: left; }
+
+  @media (max-width: 820px) {
+    .ac-banner { min-height: 0; padding-top: 17.5rem; }
+    .ac-conteudo { max-width: none; }
+    .ac-arte svg { right: 50%; transform: translateX(50%); top: 1rem; width: min(68%, 270px); }
+    .ac-arte .ac-escudo { right: 50%; top: 1rem; transform: translateX(50%); width: 70%; opacity: .12; }
+    .ac-banner::after { background: linear-gradient(0deg, rgba(3,14,10,.97) 0%, rgba(3,14,10,.85) 48%, rgba(3,14,10,.15) 80%); }
+    .ac-num { font-size: 5.6rem; }
+  }
+</style>
+
+
+    <!-- Schema.org JSON-LD (Person) -->
+    <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Marlon Myaggy",
+    "jobTitle": "Analista Técnico em Segurança do Trabalho e Desenvolvedor Full Stack",
+    "url": "https://tst-marlonbrito.github.io/",
+    "image": "https://tst-marlonbrito.github.io/static/img/Foto.jpg",
+    "sameAs": [
+      "https://www.linkedin.com/in/marlonmyaggy",
+      "https://github.com/TechAlly96"
+    ]
+  }
+  </script>
+
+    <!-- Fallback de estilos (mantém sua paleta e componentes essenciais) -->
+    <style>
+        :root {
+            --primaria: #003366;
+            --secundaria: #00AEEF;
+            --cinza: #f4f4f4;
+            --preto: #222;
+            --branco: #fff;
+            --sucesso: #dff0d8;
+            --sucesso-texto: #3c763d;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: clamp(15px, 0.6vw + 13px, 19px);
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--cinza);
+            color: var(--preto);
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        /* Acessibilidade */
+        .skip-to-content {
+            position: absolute;
+            left: -9999px;
+            top: auto;
+            width: 1px;
+            height: 1px;
+            overflow: hidden;
+        }
+
+        .skip-to-content:focus {
+            left: 1rem;
+            top: 1rem;
+            width: auto;
+            height: auto;
+            padding: .5rem .75rem;
+            background: var(--secundaria);
+            color: var(--branco);
+            border-radius: 6px;
+            z-index: 1000;
+        }
+
+        header[role="banner"] {
+            background-color: var(--primaria);
+            padding: 0.5rem 0;
+            color: var(--branco);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, .1);
+        }
+
+        .navbar {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: .4rem;
+            padding: .3rem 0;
+        }
+
+        .brand {
+            color: var(--branco);
+            text-decoration: none;
+            font-size: 1.6rem;
+            font-weight: 700;
+            letter-spacing: .3px;
+        }
+
+        .brand span {
+            color: var(--secundaria);
+        }
+
+        .menu {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1.6rem;
+            margin: 0;
+            padding: 0;
+            width: 100%;
+        }
+
+        .menu a {
+            color: var(--branco);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: .95rem;
+            letter-spacing: .3px;
+            padding: .2rem 0;
+            border-bottom: 2px solid transparent;
+            opacity: .9;
+            transition: border-color .3s ease, opacity .3s ease;
+        }
+
+        .menu a:hover,
+        .menu a:focus {
+            border-bottom-color: var(--secundaria);
+            opacity: 1;
+            outline: none;
+        }
+
+        main {
+            padding: 2.5rem 0;
+            min-height: 70vh;
+        }
+
+        .card {
+            background: var(--branco);
+            border-radius: 10px;
+            padding: 1.5rem;
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+            transition: transform 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+        }
+
+        .btn-secundaria {
+            background-color: var(--secundaria);
+            color: #fff;
+            padding: .7rem 1.4rem;
+            font-size: 1rem;
+            border: none;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background .3s ease;
+        }
+
+        .btn-secundaria:hover,
+        .btn-secundaria:focus {
+            background-color: #007bbd;
+            outline: none;
+        }
+
+        .flash-msg {
+            background: var(--sucesso);
+            color: var(--sucesso-texto);
+            padding: 1rem;
+            border-radius: 5px;
+            margin-bottom: 1rem;
+        }
+
+        footer {
+            background-color: var(--primaria);
+            color: var(--branco);
+            text-align: center;
+            padding: 1.5rem 0;
+            margin-top: 3rem;
+            font-size: .95rem;
+        }
+
+        footer p {
+            margin: .4rem 0;
+            line-height: 1.4;
+        }
+
+        /* Responsivo */
+        @media (max-width: 768px) {
+            .menu {
+                gap: 1rem;
+            }
+
+            .menu a {
+                font-size: .85rem;
+            }
+
+            .brand {
+                font-size: 1.35rem;
+            }
+        }
+    </style>
+
+    <!-- Identidade premium (verde, dourado e creme): carregada por último, prevalece sobre o restante -->
+    <link rel="stylesheet" href="/static/css/premium.css?v=p2" />
+</head>
+
+<body>
+    <a class="skip-to-content" href="#conteudo">Pular para o conteúdo</a>
+
+    
+    <header role="banner" class="topo">
+        <div class="container navbar" role="navigation" aria-label="principal">
+            <a class="brand" href="/" aria-label="Marlon Myaggy, página inicial">
+                <img class="brand-escudo" src="/static/img/marca/escudo-96.webp" alt="" width="36" height="44">
+                <span class="brand-texto"><span class="brand-nome"><b>Marlon</b> <span>Myaggy</span></span><small>Segurança do Trabalho</small></span>
+            </a>
+            <ul id="menu" class="menu">
+                <li><a href="/">Início</a></li>
+                <li><a href="/projetos/">Projetos</a></li>
+                <li><a href="/artigos/">Artigos</a></li>
+                <li><a href="/academia/" aria-current="page">Academia 4.0</a></li>
+                <li><a href="/livros/">Livros</a></li>
+                <li><a class="menu-cta" href="/#contato">Contato</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main id="conteudo" class="container" role="main">
+        
+        
+        
+        
+<!-- BANNER (capa do curso) -->
+<section class="ac-banner" aria-labelledby="ac-titulo">
+  <div class="ac-arte" aria-hidden="true">
+    <img class="ac-escudo" src="/static/img/marca/escudo-220.webp" alt="">
+    <svg viewBox="0 0 420 380" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="acOuro" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#f3dc98"/><stop offset=".5" stop-color="#d9b45a"/><stop offset="1" stop-color="#9c7a2c"/>
+        </linearGradient>
+        <linearGradient id="acTela" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#0f4b3a"/><stop offset="1" stop-color="#051b14"/>
+        </linearGradient>
+      </defs>
+      <!-- celular -->
+      <g transform="rotate(-8 210 200)">
+        <rect x="140" y="40" width="150" height="300" rx="26" fill="#04140f" stroke="url(#acOuro)" stroke-width="5"/>
+        <rect x="153" y="60" width="124" height="258" rx="14" fill="url(#acTela)"/>
+        <rect x="192" y="48" width="46" height="6" rx="3" fill="#d9b45a" opacity=".6"/>
+        <!-- escudo com cadeado na tela -->
+        <path d="M215 105l46 17v33c0 33-20 56-46 68-26-12-46-35-46-68v-33z" fill="none" stroke="url(#acOuro)" stroke-width="5"/>
+        <rect x="197" y="152" width="36" height="30" rx="5" fill="url(#acOuro)"/>
+        <path d="M204 152v-9a11 11 0 0 1 22 0v9" fill="none" stroke="url(#acOuro)" stroke-width="5"/>
+        <circle cx="215" cy="166" r="4" fill="#04140f"/>
+        <rect x="172" y="248" width="86" height="10" rx="5" fill="#d9b45a" opacity=".55"/>
+        <rect x="186" y="268" width="58" height="8" rx="4" fill="#f6f1e4" opacity=".25"/>
+      </g>
+      <!-- balão de conversa -->
+      <g>
+        <rect x="18" y="70" width="112" height="62" rx="16" fill="#0a3a2d" stroke="#d9b45a" stroke-opacity=".7" stroke-width="2.5"/>
+        <path d="M44 132l-6 18 22-18" fill="#0a3a2d" stroke="#d9b45a" stroke-opacity=".7" stroke-width="2.5" stroke-linejoin="round"/>
+        <rect x="36" y="88" width="76" height="8" rx="4" fill="#f3dc98" opacity=".75"/>
+        <rect x="36" y="106" width="52" height="8" rx="4" fill="#f6f1e4" opacity=".35"/>
+      </g>
+      <!-- chip de IA -->
+      <g transform="translate(318 66)">
+        <rect x="0" y="0" width="74" height="74" rx="14" fill="#0a3a2d" stroke="url(#acOuro)" stroke-width="3"/>
+        <text x="37" y="47" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="26" fill="#f3dc98">IA</text>
+        <g stroke="#d9b45a" stroke-width="3" stroke-linecap="round" opacity=".8">
+          <path d="M20 -10v8M37 -10v8M54 -10v8M20 76v8M37 76v8M54 76v8M-10 20h8M-10 37h8M-10 54h8M76 20h8M76 37h8M76 54h8"/>
+        </g>
+      </g>
+      <!-- selo de verificado -->
+      <g transform="translate(322 236)">
+        <circle cx="34" cy="34" r="34" fill="#0a3a2d" stroke="url(#acOuro)" stroke-width="3"/>
+        <path d="M19 35l10 10 20-22" fill="none" stroke="#7fe0a6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <!-- alerta de golpe -->
+      <g transform="translate(40 236)">
+        <path d="M34 4l32 56H2z" fill="#0a3a2d" stroke="#d9b45a" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M34 24v18" stroke="#f3dc98" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="34" cy="52" r="3.6" fill="#f3dc98"/>
+      </g>
+    </svg>
+  </div>
+
+  <div class="ac-conteudo">
+    <p class="ac-selo"><img src="/static/img/marca/escudo-96.webp" alt="" width="26" height="32">Academia 4.0 · Original</p>
+    <h1 class="ac-titulo" id="ac-titulo">Inclusão Digital e Segurança na Internet</h1>
+    <p class="ac-meta">
+      <span class="ac-destaque">Inscrições abertas</span>
+      <span>2026</span>
+      <span class="ac-caixa">Livre</span>
+      <span>45 horas</span>
+      <span>9 módulos</span>
+      <span class="ac-caixa">Certificado</span>
+      <span>Gratuito</span>
+    </p>
+    <p class="ac-sinopse">
+      Um curso feito com calma, passo a passo, para quem quer dominar o celular e a internet no dia a dia:
+      conversar com a família, acessar serviços públicos e bancos, comprar com segurança, reconhecer os golpes
+      digitais mais comuns e usar a inteligência artificial a seu favor.
+    </p>
+    <div class="ac-acoes">
+      <a class="btn ac-btn-play" href="https://academia40.pages.dev/cursos/inclusao-digital-seguranca-internet" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>
+        Inscrever-se grátis
+      </a>
+      <a class="btn-link" href="#ac-modulos">Ver os módulos</a>
+    </div>
+  </div>
+</section>
+
+<!-- MÓDULOS -->
+<section class="ac-secao" id="ac-modulos" aria-labelledby="ac-modulos-titulo">
+  <h2 id="ac-modulos-titulo">Episódios: os 9 módulos do curso</h2>
+  <p class="ac-sub">Arraste para o lado. Cada módulo libera o seguinte quando você conclui as aulas.</p>
+  <div class="ac-fileira" role="list" tabindex="0" aria-label="Módulos do curso">
+    
+    <article class="ac-modulo" role="listitem">
+      <span class="ac-num" aria-hidden="true">0</span>
+      <div class="ac-modulo-card">
+        <small>Módulo 0</small>
+        <h3>Boas-vindas e ambientação</h3>
+        <p>Como estudar na plataforma e preparar o celular para aprender.</p>
+        <span class="ac-horas">1 h</span>
+      </div>
+    </article>
+    
+    <article class="ac-modulo" role="listitem">
+      <span class="ac-num" aria-hidden="true">1</span>
+      <div class="ac-modulo-card">
+        <small>Módulo 1</small>
+        <h3>Primeiros passos no smartphone</h3>
+        <p>Botões, gestos, configurações, acessibilidade e aplicativos das lojas oficiais.</p>
+        <span class="ac-horas">6 h</span>
+      </div>
+    </article>
+    
+    <article class="ac-modulo" role="listitem">
+      <span class="ac-num" aria-hidden="true">2</span>
+      <div class="ac-modulo-card">
+        <small>Módulo 2</small>
+        <h3>Internet e serviços do dia a dia</h3>
+        <p>Navegador, sites confiáveis, conta gov.br e aplicativo do banco.</p>
+        <span class="ac-horas">6 h</span>
+      </div>
+    </article>
+    
+    <article class="ac-modulo" role="listitem">
+      <span class="ac-num" aria-hidden="true">3</span>
+      <div class="ac-modulo-card">
+        <small>Módulo 3</small>
+        <h3>WhatsApp e redes sociais</h3>
+        <p>Mensagens, áudios, chamadas, privacidade e checagem de notícias falsas.</p>
+        <span class="ac-horas">6 h</span>
+      </div>
+    </article>
+    
+    <article class="ac-modulo" role="listitem">
+      <span class="ac-num" aria-hidden="true">4</span>
+      <div class="ac-modulo-card">
+        <small>Módulo 4</small>
+        <h3>Golpes digitais</h3>
+        <p>Como os golpistas pensam, os golpes mais comuns e o que fazer se cair em um.</p>
+        <span class="ac-horas">6 h</span>
+      </div>
+    </article>
+    
+    <article class="ac-modulo" role="listitem">
+      <span class="ac-num" aria-hidden="true">5</span>
+      <div class="ac-modulo-card">
+        <small>Módulo 5</small>
+        <h3>Senhas e privacidade</h3>
+        <p>Senhas fortes, verificação em duas etapas, permissões e seus direitos pela LGPD.</p>
+        <span class="ac-horas">6 h</span>
+      </div>
+    </article>
+    
+    <article class="ac-modulo" role="listitem">
+      <span class="ac-num" aria-hidden="true">6</span>
+      <div class="ac-modulo-card">
+        <small>Módulo 6</small>
+        <h3>Compras e pagamentos seguros</h3>
+        <p>Lojas confiáveis, direitos do consumidor, Pix, cartão virtual e boleto.</p>
+        <span class="ac-horas">6 h</span>
+      </div>
+    </article>
+    
+    <article class="ac-modulo" role="listitem">
+      <span class="ac-num" aria-hidden="true">7</span>
+      <div class="ac-modulo-card">
+        <small>Módulo 7</small>
+        <h3>Inteligência artificial no dia a dia</h3>
+        <p>O que é IA, como conversar com um assistente e como reconhecer vídeos e áudios falsos.</p>
+        <span class="ac-horas">6 h</span>
+      </div>
+    </article>
+    
+    <article class="ac-modulo" role="listitem">
+      <span class="ac-num" aria-hidden="true">8</span>
+      <div class="ac-modulo-card">
+        <small>Módulo 8</small>
+        <h3>Revisão e avaliação final</h3>
+        <p>Revisão de todo o curso e a avaliação que libera o certificado.</p>
+        <span class="ac-horas">2 h</span>
+      </div>
+    </article>
+    
+  </div>
+</section>
+
+<!-- O QUE ESPERAR -->
+<section class="ac-secao" aria-labelledby="ac-esperar-titulo">
+  <h2 id="ac-esperar-titulo">O que esperar do curso</h2>
+  <p class="ac-sub">Cada aula combina vídeo, leitura e prática, no seu ritmo e pelo próprio celular.</p>
+  <div class="ac-grade">
+    <article class="ac-item">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="10" width="38" height="26" rx="4"/><path d="M21 17l9 6-9 6z"/><path d="M16 42h16"/></svg>
+      <h3>Videoaulas narradas</h3>
+      <p>22 videoaulas com slides ilustrados e narração clara, sem pressa. O progresso é salvo e o vídeo retoma de onde você parou.</p>
+    </article>
+    <article class="ac-item">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 8h22l10 10v22H8z"/><path d="M15 22h18M15 29h18M15 36h11"/></svg>
+      <h3>Apostilas com áudio</h3>
+      <p>38 apostilas ilustradas, com passo a passo, figuras e o botão "Ouvir esta aula" para quem prefere escutar ou tem pouca visão.</p>
+    </article>
+    <article class="ac-item">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4l16 6v11c0 11-7 19-16 23C15 40 8 32 8 21V10z"/><path d="M17 24l5 5 9-11"/></svg>
+      <h3>Certificado verificável</h3>
+      <p>Avaliação final com correção automática. Aprovado, você recebe o certificado de 45 horas com código e QR Code, que qualquer pessoa pode conferir online.</p>
+    </article>
+  </div>
+</section>
+
+<!-- NÚMEROS -->
+<section class="ac-secao" aria-label="O curso em números">
+  <dl class="ac-numeros">
+    <div><dt>45 h</dt><dd>de carga horária</dd></div>
+    <div><dt>61</dt><dd>aulas em 9 módulos</dd></div>
+    <div><dt>22</dt><dd>videoaulas</dd></div>
+    <div><dt>38</dt><dd>apostilas com áudio</dd></div>
+  </dl>
+</section>
+
+<!-- PARA QUEM É / O QUE VOCÊ VAI APRENDER -->
+<section class="ac-secao" aria-labelledby="ac-publico-titulo">
+  <div class="ac-duas">
+    <article class="ac-item">
+      <h2 id="ac-publico-titulo" style="font-size:1.35rem;margin:0 0 .8rem">Para quem é</h2>
+      <ul class="ac-lista">
+        <li>Idosos que querem usar o celular com autonomia e sem medo.</li>
+        <li>Pessoas com pouca familiaridade com tecnologia, que começam do zero.</li>
+        <li>Familiares e cuidadores que ajudam alguém a se proteger na internet.</li>
+        <li>Toda a comunidade que quer reconhecer golpes antes de cair neles.</li>
+      </ul>
+    </article>
+    <article class="ac-item">
+      <h2 style="font-size:1.35rem;margin:0 0 .8rem">O que você vai aprender</h2>
+      <ul class="ac-lista">
+        <li>Usar o smartphone com segurança e autonomia.</li>
+        <li>Acessar serviços do dia a dia, como gov.br e aplicativos de banco.</li>
+        <li>Usar WhatsApp e redes sociais com responsabilidade.</li>
+        <li>Reconhecer e evitar golpes digitais e notícias falsas.</li>
+        <li>Criar senhas fortes e ativar a verificação em duas etapas.</li>
+        <li>Comprar e pagar com Pix, cartão e boleto de forma segura.</li>
+        <li>Conhecer a inteligência artificial e usá-la a seu favor.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section class="ac-secao" aria-labelledby="ac-como-titulo">
+  <h2 id="ac-como-titulo">Como funciona</h2>
+  <p class="ac-sub">Do cadastro ao certificado, em quatro passos.</p>
+  <div class="ac-grade" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
+    <article class="ac-item"><h3>1. Cadastre-se</h3><p>Crie a sua conta com nome completo e CPF, exatamente como devem sair no certificado.</p></article>
+    <article class="ac-item"><h3>2. Inscreva-se</h3><p>Escolha o curso e faça a inscrição gratuita. A primeira aula abre na hora.</p></article>
+    <article class="ac-item"><h3>3. Estude no seu ritmo</h3><p>Assista, leia ou ouça cada aula até o fim. A próxima aula é liberada automaticamente.</p></article>
+    <article class="ac-item"><h3>4. Receba o certificado</h3><p>Faça a avaliação final (nota mínima 70) e emita o certificado com QR Code de verificação.</p></article>
+  </div>
+</section>
+
+<!-- OUTROS CURSOS -->
+<section class="ac-secao" aria-labelledby="ac-breve-titulo">
+  <h2 id="ac-breve-titulo">Também com inscrições abertas</h2>
+  <div class="ac-breve">
+    <span class="ac-caixa">Inscrições abertas</span>
+    <div>
+      <h3>Transformação Digital para Microempresas</h3>
+      <p>Leve o seu pequeno negócio para o digital com ferramentas gratuitas: Google, redes sociais, WhatsApp Business, Pix, preço e caixa, IA e LGPD. 45 horas, com certificado.</p>
+    </div>
+    <a class="btn-link" href="https://academia40.pages.dev/cursos" target="_blank" rel="noopener">Ver curso</a>
+  </div>
+  <div class="ac-breve" style="margin-top:1rem">
+    <span class="ac-caixa">Inscrições abertas</span>
+    <div>
+      <h3>Constituição Federal de 1988</h3>
+      <p>A lei mais importante do Brasil, artigo por artigo, em palavras que todo mundo entende. 54 horas, com certificado.</p>
+    </div>
+    <a class="btn-link" href="https://academia40.pages.dev/cursos" target="_blank" rel="noopener">Ver curso</a>
+  </div>
+</section>
+
+<!-- CHAMADA FINAL -->
+<section class="ac-final" aria-labelledby="ac-final-titulo">
+  <div class="faixa-premium">
+    <div>
+      <p class="eyebrow">Academia 4.0 · Marlon Myaggy</p>
+      <h2 id="ac-final-titulo">Comece hoje, de graça</h2>
+      <p>Preparação para a revolução 4.0: tecnologia com segurança, para todas as idades.</p>
+    </div>
+    <a class="btn" href="https://academia40.pages.dev/cursos/inclusao-digital-seguranca-internet" target="_blank" rel="noopener">Inscrever-se grátis</a>
+  </div>
+</section>
+
+    </main>
+
+    
+
+    <footer role="contentinfo" class="rodape-site">
+        <div class="container rodape-grade">
+            <div class="rodape-marca">
+                <img src="/static/img/marca/escudo-96.webp" alt="" width="40" height="49" loading="lazy">
+                <p><strong>Marlon <span>Myaggy</span></strong><small>Segurança do Trabalho · Sistemas sob medida</small></p>
+            </div>
+            <nav class="rodape-links" aria-label="Rodapé">
+                <a href="/projetos/">Projetos</a>
+                <a href="/artigos/">Artigos</a>
+                <a href="/academia/">Academia 4.0</a>
+                <a href="/livros/">Livros</a>
+                <a href="/?orcamento=geral#contato">Solicitar orçamento</a>
+            </nav>
+            <p class="rodape-chamada">Artigos técnicos toda segunda-feira<small>gratuitos · leitura e áudio no site</small></p>
+        </div>
+        <div class="container rodape-base">
+            <p>© <span id="year"></span> Marlon Myaggy. Todos os direitos reservados.</p>
+            <button type="button" id="btn-instalar" class="btn-instalar" hidden>
+                <img src="/static/icons/icon-192.png" alt="" width="22" height="22"> Instalar app
+            </button>
+        </div>
+    </footer>
+
+    <!-- JS básico para ano no rodapé -->
+    <script>
+        (function () {
+            var y = document.getElementById('year');
+            if (y) y.textContent = new Date().getFullYear();
+        })();
+    </script>
+
+    <!-- PWA: service worker + botão "Instalar app" (só aparece quando o navegador permite) -->
+    <script>
+        (function () {
+            if ('serviceWorker' in navigator) {
+                window.addEventListener('load', function () {
+                    navigator.serviceWorker.register('/sw.js', { scope: '/' }).catch(function () {});
+                });
+            }
+            var pedido = null, btn = document.getElementById('btn-instalar');
+            window.addEventListener('beforeinstallprompt', function (e) {
+                e.preventDefault(); pedido = e; if (btn) btn.hidden = false;
+            });
+            if (btn) btn.addEventListener('click', function () {
+                if (!pedido) return;
+                pedido.prompt();
+                pedido.userChoice.finally(function () { pedido = null; btn.hidden = true; });
+            });
+            window.addEventListener('appinstalled', function () { if (btn) btn.hidden = true; });
+        })();
+    </script>
+    
+<script>window.MM_ESTATICO={"base": "", "form": "", "email": "tst.marlonbrito@gmail.com", "linkedin": "https://www.linkedin.com/in/marlonmyaggy", "orcamentos": {"gestao_sst": "Olá, Marlon! Tenho interesse em um orçamento para: Sistema de Gestão SST.\n\nEmpresa:\nRamo de atividade:\nTamanho (colaboradores ou veículos):\nO que preciso controlar:\nTelefone/WhatsApp:", "checklist_pwa": "Olá, Marlon! Tenho interesse em um orçamento para: Gestão de Frota (checklist veicular + controle de combustível).\n\nEmpresa:\nRamo de atividade:\nTamanho (colaboradores ou veículos):\nO que preciso controlar:\nTelefone/WhatsApp:", "dashboard_3d": "Olá, Marlon! Tenho interesse em um orçamento para: Dashboard de dados geológicos/de campo (Inteligência Geológica).\n\nEmpresa:\nRamo de atividade:\nTamanho (colaboradores ou veículos):\nO que preciso controlar:\nTelefone/WhatsApp:", "sites_ongs": "Olá, Marlon! Tenho interesse em um orçamento para: Site para ONG/associação (portal, loja virtual e doações).\n\nEmpresa:\nRamo de atividade:\nTamanho (colaboradores ou veículos):\nO que preciso controlar:\nTelefone/WhatsApp:", "geral": "Olá, Marlon! Gostaria de um orçamento para um sistema sob medida.\n\nEmpresa:\nO que preciso resolver:\nTelefone/WhatsApp:"}};</script>
+<script src="/static/js/estatico.js?v=1" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9190da19987f438aa912c3545b19a63b"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+
+</html>
