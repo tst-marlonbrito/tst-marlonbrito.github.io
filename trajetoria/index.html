@@ -1,0 +1,1448 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Trajetória — Segurança do Trabalho, tecnologia e campo | Marlon Brito</title>
+    <meta name="description"
+        content="Linha do tempo profissional de Marlon Brito: Exército, tecnologia, segurança eletrônica e Segurança do Trabalho em mineração, com fotos." />
+    <link rel="canonical" href="https://tst-marlonbrito.github.io/trajetoria/" />
+
+    <!-- Ícones e app instalável (PWA) -->
+    <link rel="icon" href="/static/icons/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/static/icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/static/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="/static/manifest.webmanifest" />
+    <meta name="theme-color" content="#06231b" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Marlon Myaggy" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="application-name" content="Marlon Myaggy" />
+
+    <!-- Social (Open Graph / Twitter) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Trajetória" />
+    <meta property="og:description"
+        content="Linha do tempo profissional de Marlon Brito: Exército, tecnologia, segurança eletrônica e Segurança do Trabalho em mineração, com fotos." />
+    <meta property="og:url" content="https://tst-marlonbrito.github.io/trajetoria/" />
+    <meta property="og:image" content="https://tst-marlonbrito.github.io/static/images/og-cover.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Trajetória" />
+    <meta name="twitter:description"
+        content="Linha do tempo profissional de Marlon Brito: Exército, tecnologia, segurança eletrônica e Segurança do Trabalho em mineração, com fotos." />
+    <meta name="twitter:image" content="https://tst-marlonbrito.github.io/static/images/og-cover.jpg" />
+
+    <!-- Tipografia própria (Lora + Inter), servida pelo próprio site: rápida e sem depender de terceiros -->
+    <link rel="preload" href="/static/fonts/site/Inter-Regular.woff" as="font" type="font/woff" crossorigin />
+    <link rel="preload" href="/static/fonts/site/Lora-Variable.woff" as="font" type="font/woff" crossorigin />
+
+    <!-- CSS externo (opcional). Se não existir, o bloco <style> abaixo garante o visual. -->
+    <link rel="stylesheet" href="/static/css/main.css?v=p1" />
+
+    <link rel="stylesheet" href="/static/css/trajetoria.css?v=1" />
+
+    <!-- Schema.org JSON-LD (Person) -->
+    <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Marlon Myaggy",
+    "jobTitle": "Analista Técnico em Segurança do Trabalho e Desenvolvedor Full Stack",
+    "url": "https://tst-marlonbrito.github.io/",
+    "image": "https://tst-marlonbrito.github.io/static/img/Foto.jpg",
+    "sameAs": [
+      "https://www.linkedin.com/in/marlonmyaggy",
+      "https://github.com/TechAlly96"
+    ]
+  }
+  </script>
+
+    <!-- Fallback de estilos (mantém sua paleta e componentes essenciais) -->
+    <style>
+        :root {
+            --primaria: #003366;
+            --secundaria: #00AEEF;
+            --cinza: #f4f4f4;
+            --preto: #222;
+            --branco: #fff;
+            --sucesso: #dff0d8;
+            --sucesso-texto: #3c763d;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: clamp(15px, 0.6vw + 13px, 19px);
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--cinza);
+            color: var(--preto);
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        /* Acessibilidade */
+        .skip-to-content {
+            position: absolute;
+            left: -9999px;
+            top: auto;
+            width: 1px;
+            height: 1px;
+            overflow: hidden;
+        }
+
+        .skip-to-content:focus {
+            left: 1rem;
+            top: 1rem;
+            width: auto;
+            height: auto;
+            padding: .5rem .75rem;
+            background: var(--secundaria);
+            color: var(--branco);
+            border-radius: 6px;
+            z-index: 1000;
+        }
+
+        header[role="banner"] {
+            background-color: var(--primaria);
+            padding: 0.5rem 0;
+            color: var(--branco);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, .1);
+        }
+
+        .navbar {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: .4rem;
+            padding: .3rem 0;
+        }
+
+        .brand {
+            color: var(--branco);
+            text-decoration: none;
+            font-size: 1.6rem;
+            font-weight: 700;
+            letter-spacing: .3px;
+        }
+
+        .brand span {
+            color: var(--secundaria);
+        }
+
+        .menu {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1.6rem;
+            margin: 0;
+            padding: 0;
+            width: 100%;
+        }
+
+        .menu a {
+            color: var(--branco);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: .95rem;
+            letter-spacing: .3px;
+            padding: .2rem 0;
+            border-bottom: 2px solid transparent;
+            opacity: .9;
+            transition: border-color .3s ease, opacity .3s ease;
+        }
+
+        .menu a:hover,
+        .menu a:focus {
+            border-bottom-color: var(--secundaria);
+            opacity: 1;
+            outline: none;
+        }
+
+        main {
+            padding: 2.5rem 0;
+            min-height: 70vh;
+        }
+
+        .card {
+            background: var(--branco);
+            border-radius: 10px;
+            padding: 1.5rem;
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+            transition: transform 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+        }
+
+        .btn-secundaria {
+            background-color: var(--secundaria);
+            color: #fff;
+            padding: .7rem 1.4rem;
+            font-size: 1rem;
+            border: none;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background .3s ease;
+        }
+
+        .btn-secundaria:hover,
+        .btn-secundaria:focus {
+            background-color: #007bbd;
+            outline: none;
+        }
+
+        .flash-msg {
+            background: var(--sucesso);
+            color: var(--sucesso-texto);
+            padding: 1rem;
+            border-radius: 5px;
+            margin-bottom: 1rem;
+        }
+
+        footer {
+            background-color: var(--primaria);
+            color: var(--branco);
+            text-align: center;
+            padding: 1.5rem 0;
+            margin-top: 3rem;
+            font-size: .95rem;
+        }
+
+        footer p {
+            margin: .4rem 0;
+            line-height: 1.4;
+        }
+
+        /* Responsivo */
+        @media (max-width: 768px) {
+            .menu {
+                gap: 1rem;
+            }
+
+            .menu a {
+                font-size: .85rem;
+            }
+
+            .brand {
+                font-size: 1.35rem;
+            }
+        }
+    </style>
+
+    <!-- Identidade premium (verde, dourado e creme): carregada por último, prevalece sobre o restante -->
+    <link rel="stylesheet" href="/static/css/premium.css?v=p3" />
+</head>
+
+<body>
+    <a class="skip-to-content" href="#conteudo">Pular para o conteúdo</a>
+
+    
+    <header role="banner" class="topo">
+        <div class="container navbar" role="navigation" aria-label="principal">
+            <a class="brand" href="/" aria-label="Marlon Myaggy, página inicial">
+                <img class="brand-escudo" src="/static/img/marca/escudo-96.webp" alt="" width="36" height="44">
+                <span class="brand-texto"><span class="brand-nome"><b>Marlon</b> <span>Myaggy</span></span><small>Segurança do Trabalho</small></span>
+            </a>
+            <ul id="menu" class="menu">
+                <li><a href="/">Início</a></li>
+                <li><a href="/trajetoria/" aria-current="page">Trajetória</a></li>
+                <li><a href="/projetos/">Projetos</a></li>
+                <li><a href="/artigos/">Artigos</a></li>
+                <li><a href="/academia/">Academia 4.0</a></li>
+                <li><a href="/livros/">Livros</a></li>
+                <li><a class="menu-cta" href="/#contato">Contato</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main id="conteudo" class="container" role="main">
+        
+        
+        
+        
+<div class="tj" id="tj">
+    <script>document.getElementById('tj').classList.add('tj-js');</script>
+    <div class="tj-topo">
+        <p class="eyebrow">Linha do tempo</p>
+        <h1>Trajetória</h1>
+        <p>Do primeiro emprego à segurança em mineração, passando por quartel, tecnologia e negócio próprio. Toque em cada marco para ver a história e as fotos.</p>
+    </div>
+
+    <div class="tj-filtros" role="group" aria-label="Filtrar marcos">
+        
+        <button type="button" data-filtro="todos" aria-pressed="true">Tudo</button>
+        
+        <button type="button" data-filtro="seg" aria-pressed="false">Segurança</button>
+        
+        <button type="button" data-filtro="tec" aria-pressed="false">Tecnologia</button>
+        
+        <button type="button" data-filtro="form" aria-pressed="false">Formação</button>
+        
+        <button type="button" data-filtro="inicio" aria-pressed="false">Primeiros passos</button>
+        
+    </div>
+
+    <ol class="tj-linha">
+        
+        
+        <li class="tj-marco tj-peq" id="primeiro-emprego" data-cat="inicio">
+            <h2 class="tj-h"><button type="button" class="tj-cab" aria-expanded="false" aria-controls="d-primeiro-emprego">
+                <span class="tj-bola"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z M3 7l9 7 9-7"/></svg></span>
+                <span>
+                    <span class="tj-ano">2001</span>
+                    <span class="tj-nome">Mobiliadora Santos Diniz</span>
+                    <span class="tj-curto">O primeiro emprego.</span>
+                    <span class="tj-mais">Ler mais<i></i></span>
+                </span>
+            </button></h2>
+            <div class="tj-det" id="d-primeiro-emprego">
+                <p class="tj-per">Agosto de 2001 a maio de 2002</p>
+                <p class="tj-cargo">Office boy</p>
+                <p>Foi aqui que a minha vida profissional começou.</p>
+                
+                
+                
+                
+            </div>
+        </li>
+        
+        
+        
+        <li class="tj-marco" id="exercito" data-cat="inicio">
+            <h2 class="tj-h"><button type="button" class="tj-cab" aria-expanded="false" aria-controls="d-exercito">
+                <span class="tj-bola"><img src="/static/img/trajetoria/capa-exercito.webp" alt="" width="94" height="94" loading="lazy"></span>
+                <span>
+                    <span class="tj-ano">2004</span>
+                    <span class="tj-nome">Exército Brasileiro</span>
+                    <span class="tj-curto">Disciplina, trabalho em equipe e o primeiro curso de informática.</span>
+                    <span class="tj-mais">10 fotos<i></i></span>
+                </span>
+            </button></h2>
+            <div class="tj-det" id="d-exercito">
+                <p class="tj-per">CPOR/CMBH, Pampulha, Belo Horizonte</p>
+                <p class="tj-cargo">Soldado de 1ª classe</p>
+                <p>Servi no CPOR/CMBH, na Pampulha. Disciplina, resistência e trabalho em equipe vieram daqui.</p><p>Pelo projeto Soldado Cidadão, em parceria com o SENAI, fiz o curso de montagem e manutenção de microcomputadores e empreendedorismo. Foi a semente de tudo o que veio na tecnologia.</p>
+                
+                
+                
+                <div class="tj-galeria">
+                    <div class="tj-trilho" tabindex="0" aria-label="Fotos: Exército Brasileiro">
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: A tropa em forma no pátio do CPOR/CMBH."><img src="/static/img/trajetoria/exercito-01.webp" alt="A tropa em forma no pátio do CPOR/CMBH." width="713" height="454" loading="lazy"></button>
+                            <figcaption>A tropa em forma no pátio do CPOR/CMBH.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Formatura com equipamento completo."><img src="/static/img/trajetoria/exercito-02.webp" alt="Formatura com equipamento completo." width="720" height="540" loading="lazy"></button>
+                            <figcaption>Formatura com equipamento completo.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Marcha em trilha, com mochila e equipamento."><img src="/static/img/trajetoria/exercito-03.webp" alt="Marcha em trilha, com mochila e equipamento." width="648" height="540" loading="lazy"></button>
+                            <figcaption>Marcha em trilha, com mochila e equipamento.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: A coluna seguindo pela estrada de terra."><img src="/static/img/trajetoria/exercito-04.webp" alt="A coluna seguindo pela estrada de terra." width="720" height="540" loading="lazy"></button>
+                            <figcaption>A coluna seguindo pela estrada de terra.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Instrução de tiro."><img src="/static/img/trajetoria/exercito-05.webp" alt="Instrução de tiro." width="720" height="540" loading="lazy"></button>
+                            <figcaption>Instrução de tiro.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Treinamento físico no pátio."><img src="/static/img/trajetoria/exercito-06.webp" alt="Treinamento físico no pátio." width="720" height="540" loading="lazy"></button>
+                            <figcaption>Treinamento físico no pátio.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Exercício no terreno."><img src="/static/img/trajetoria/exercito-07.webp" alt="Exercício no terreno." width="442" height="291" loading="lazy"></button>
+                            <figcaption>Exercício no terreno.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Na guarita, com o fuzil apontado para cima e a munição na mão."><img src="/static/img/trajetoria/exercito-08.webp" alt="Na guarita, com o fuzil apontado para cima e a munição na mão." width="720" height="466" loading="lazy"></button>
+                            <figcaption>Na guarita, com o fuzil apontado para cima e a munição na mão.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: No escritório do quartel, à esquerda, de braços cruzados."><img src="/static/img/trajetoria/exercito-09.webp" alt="No escritório do quartel, à esquerda, de braços cruzados." width="705" height="465" loading="lazy"></button>
+                            <figcaption>No escritório do quartel, à esquerda, de braços cruzados.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Ao lado do helicóptero."><img src="/static/img/trajetoria/exercito-10.webp" alt="Ao lado do helicóptero." width="705" height="452" loading="lazy"></button>
+                            <figcaption>Ao lado do helicóptero.</figcaption>
+                        </figure>
+                        
+                    </div>
+                    
+                    <div class="tj-pag"><span>1 de 10</span><div><button type="button" class="tj-seta" data-passo="-1" aria-label="Foto anterior" disabled>‹</button><button type="button" class="tj-seta" data-passo="1" aria-label="Próxima foto">›</button></div></div>
+                    
+                </div>
+                
+                
+            </div>
+        </li>
+        
+        
+        
+        <li class="tj-marco tj-peq" id="pif-paf" data-cat="inicio">
+            <h2 class="tj-h"><button type="button" class="tj-cab" aria-expanded="false" aria-controls="d-pif-paf">
+                <span class="tj-bola"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8l9-5 9 5v9l-9 5-9-5z M3 8l9 5 9-5 M12 13v9"/></svg></span>
+                <span>
+                    <span class="tj-ano">2006</span>
+                    <span class="tj-nome">Pif Paf (Rio Branco Alimentos)</span>
+                    <span class="tj-curto">A adaptação à vida civil.</span>
+                    <span class="tj-mais">Ler mais<i></i></span>
+                </span>
+            </button></h2>
+            <div class="tj-det" id="d-pif-paf">
+                <p class="tj-per">Janeiro de 2006 a julho de 2008</p>
+                <p class="tj-cargo">Auxiliar de almoxarifado</p>
+                <p>Depois do quartel, aprendi a trabalhar para os outros. Foi ali que descobri que também podia trabalhar para mim.</p>
+                
+                
+                
+                
+            </div>
+        </li>
+        
+        
+        
+        <li class="tj-marco" id="sma" data-cat="tec">
+            <h2 class="tj-h"><button type="button" class="tj-cab" aria-expanded="false" aria-controls="d-sma">
+                <span class="tj-bola"><img src="/static/img/trajetoria/capa-sma.webp" alt="" width="94" height="94" loading="lazy"></span>
+                <span>
+                    <span class="tj-ano">Itabirito (MG)</span>
+                    <span class="tj-nome">SMA Informática</span>
+                    <span class="tj-curto">Do computador de mesa ao celular, o primeiro negócio próprio.</span>
+                    <span class="tj-mais">4 fotos<i></i></span>
+                </span>
+            </button></h2>
+            <div class="tj-det" id="d-sma">
+                <p class="tj-per">Itabirito (MG)</p>
+                <p class="tj-cargo">Fundador e técnico</p>
+                <p>SMA vem de São Miguel Arcanjo, nome que dei ao meu primeiro negócio.</p><p>Comecei com computadores de mesa, evoluí para notebooks, com especialização em Belo Horizonte, e depois para redes e celulares.</p><p>Em novembro de 2013, formalizei a empresa. Com o tempo, a SMA evoluiu e virou a Vigiai Segurança Eletrônica: a mesma empresa e o mesmo laboratório, com um novo foco.</p>
+                
+                <ul class="tj-pontos"><li>Sistema Blindado SMA: o computador voltava ao estado original a cada reinício, com treinamento para o cliente</li><li>Redes cabeadas e Wi-Fi com Mikrotik, controle de banda e assinantes</li><li>Manutenção Assistida: o conserto era gravado em vídeo para o cliente acompanhar, com aparelhos recebidos até pelos Correios</li></ul>
+                
+                <div class="tj-galeria">
+                    <div class="tj-trilho" tabindex="0" aria-label="Fotos: SMA Informática">
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: O carro da SMA, com a marca rodando pela cidade."><img src="/static/img/trajetoria/sma-01.webp" alt="O carro da SMA, com a marca rodando pela cidade." width="640" height="421" loading="lazy"></button>
+                            <figcaption>O carro da SMA, com a marca rodando pela cidade.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto tj-inteira">
+                            <button type="button" aria-label="Ampliar foto: No laboratório, com um notebook aberto na bancada."><img src="/static/img/trajetoria/sma-02.webp" alt="No laboratório, com um notebook aberto na bancada." width="675" height="900" loading="lazy"></button>
+                            <figcaption>No laboratório, com um notebook aberto na bancada.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto tj-inteira">
+                            <button type="button" aria-label="Ampliar foto: Bancada de manutenção: computador de mesa e notebook lado a lado."><img src="/static/img/trajetoria/sma-03.webp" alt="Bancada de manutenção: computador de mesa e notebook lado a lado." width="900" height="394" loading="lazy"></button>
+                            <figcaption>Bancada de manutenção: computador de mesa e notebook lado a lado.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Canal Manutenção Assistida: o cliente via o próprio conserto."><img src="/static/img/trajetoria/sma-04.webp" alt="Canal Manutenção Assistida: o cliente via o próprio conserto." width="300" height="183" loading="lazy"></button>
+                            <figcaption>Canal Manutenção Assistida: o cliente via o próprio conserto.</figcaption>
+                        </figure>
+                        
+                    </div>
+                    
+                    <div class="tj-pag"><span>1 de 4</span><div><button type="button" class="tj-seta" data-passo="-1" aria-label="Foto anterior" disabled>‹</button><button type="button" class="tj-seta" data-passo="1" aria-label="Próxima foto">›</button></div></div>
+                    
+                </div>
+                
+                <p class="tj-lig"><a class="btn-link" href="#vigiai">Veja no que a SMA se transformou</a></p>
+            </div>
+        </li>
+        
+        
+        
+        <li class="tj-marco tj-peq" id="mms" data-cat="tec">
+            <h2 class="tj-h"><button type="button" class="tj-cab" aria-expanded="false" aria-controls="d-mms">
+                <span class="tj-bola"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.5"/></svg></span>
+                <span>
+                    <span class="tj-ano">2009</span>
+                    <span class="tj-nome">MMS Informática, Foto e Estúdio Digital</span>
+                    <span class="tj-curto">Lan house, estúdio fotográfico e laboratório de manutenção.</span>
+                    <span class="tj-mais">Ler mais<i></i></span>
+                </span>
+            </button></h2>
+            <div class="tj-det" id="d-mms">
+                <p class="tj-per">Centro de Itabirito (MG)</p>
+                <p class="tj-cargo">Sócio-fundador</p>
+                <p>Com mais dois sócios, abri uma loja que reunia lan house, estúdio fotográfico e laboratório de manutenção. Uma lição prática sobre sociedade, custos e gestão.</p>
+                
+                
+                
+                
+            </div>
+        </li>
+        
+        
+        
+        <li class="tj-marco tj-peq" id="telemont" data-cat="tec">
+            <h2 class="tj-h"><button type="button" class="tj-cab" aria-expanded="false" aria-controls="d-telemont">
+                <span class="tj-bola"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 10v11 M8 21h8 M7.5 12a6 6 0 010-7 M16.5 12a6 6 0 000-7 M4.5 14.5a10 10 0 010-12 M19.5 14.5a10 10 0 000-12"/><circle cx="12" cy="8.5" r="1.5"/></svg></span>
+                <span>
+                    <span class="tj-ano">2010</span>
+                    <span class="tj-nome">Telemont</span>
+                    <span class="tj-curto">Telecomunicações de dia, laboratório em paralelo.</span>
+                    <span class="tj-mais">Ler mais<i></i></span>
+                </span>
+            </button></h2>
+            <div class="tj-det" id="d-telemont">
+                <p class="tj-per">Outubro de 2010 a fevereiro de 2012</p>
+                <p class="tj-cargo">Técnico em telecomunicações</p>
+                <p>Atuei em telecomunicações sem fechar o laboratório de computadores, que seguiu em paralelo.</p>
+                
+                
+                
+                
+            </div>
+        </li>
+        
+        
+        
+        <li class="tj-marco" id="vale" data-cat="seg">
+            <h2 class="tj-h"><button type="button" class="tj-cab" aria-expanded="false" aria-controls="d-vale">
+                <span class="tj-bola"><img src="/static/img/trajetoria/capa-vale.webp" alt="" width="94" height="94" loading="lazy"></span>
+                <span>
+                    <span class="tj-ano">2013</span>
+                    <span class="tj-nome">Vale</span>
+                    <span class="tj-curto">Aprovado com 3 meses de curso. Criei um painel para gerir os vasos de pressão de todo o complexo.</span>
+                    <span class="tj-mais">7 fotos<i></i></span>
+                </span>
+            </button></h2>
+            <div class="tj-det" id="d-vale">
+                <p class="tj-per">Março de 2013 a março de 2014 • Complexo Vargem Grande (MG)</p>
+                <p class="tj-cargo">Estagiário de Segurança do Trabalho • Programa de Estágio Vale</p>
+                
+                
+                <div class="tj-destaque">
+                    <h3>Painel de vasos de pressão</h3>
+                    <p>Fiz o levantamento em campo dos vasos de pressão das minas de Abóboras, Vargem Grande e Capitão do Mato e do TFA. Depois criei, em Excel, um mapa clicável sobre imagem de satélite: verde ou vermelho conforme o estado de cada vaso, com ficha e fotos. O projeto foi reconhecido pela gestão de SSO.</p>
+                    
+                </div>
+                
+                <ul class="tj-pontos"><li>Palestra de 2 horas sobre excesso de confiança, na SIPATMIN</li><li>Treinamento de acesso ao TFA</li><li>Verificação de pontos sem proteção em correia transportadora</li><li>Apoio à gestão dos RACs, à implantação do VPS e aos registros de inspeção no SAP</li><li>Controle de EPI, fichas e acompanhamento de oficina</li></ul>
+                
+                <div class="tj-galeria">
+                    <div class="tj-trilho" tabindex="0" aria-label="Fotos: Vale">
+                        
+                        <figure class="tj-foto tj-inteira">
+                            <button type="button" aria-label="Ampliar foto: Em campo, na mina."><img src="/static/img/trajetoria/vale-01.webp" alt="Em campo, na mina." width="439" height="598" loading="lazy"></button>
+                            <figcaption>Em campo, na mina.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: No palco da SIPATMIN, durante a palestra."><img src="/static/img/trajetoria/vale-02.webp" alt="No palco da SIPATMIN, durante a palestra." width="720" height="540" loading="lazy"></button>
+                            <figcaption>No palco da SIPATMIN, durante a palestra.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Auditório cheio na oficina."><img src="/static/img/trajetoria/vale-03.webp" alt="Auditório cheio na oficina." width="720" height="540" loading="lazy"></button>
+                            <figcaption>Auditório cheio na oficina.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Simulado de combate a incêndio florestal."><img src="/static/img/trajetoria/vale-04.webp" alt="Simulado de combate a incêndio florestal." width="720" height="720" loading="lazy"></button>
+                            <figcaption>Simulado de combate a incêndio florestal.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Cuidados com animais peçonhentos, na SIPATMIN 2013."><img src="/static/img/trajetoria/vale-05.webp" alt="Cuidados com animais peçonhentos, na SIPATMIN 2013." width="720" height="720" loading="lazy"></button>
+                            <figcaption>Cuidados com animais peçonhentos, na SIPATMIN 2013.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Carregadeira de grande porte na área de manutenção."><img src="/static/img/trajetoria/vale-06.webp" alt="Carregadeira de grande porte na área de manutenção." width="900" height="500" loading="lazy"></button>
+                            <figcaption>Carregadeira de grande porte na área de manutenção.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Os equipamentos da mina, em montagem da época."><img src="/static/img/trajetoria/vale-07.webp" alt="Os equipamentos da mina, em montagem da época." width="720" height="723" loading="lazy"></button>
+                            <figcaption>Os equipamentos da mina, em montagem da época.</figcaption>
+                        </figure>
+                        
+                    </div>
+                    
+                    <div class="tj-pag"><span>1 de 7</span><div><button type="button" class="tj-seta" data-passo="-1" aria-label="Foto anterior" disabled>‹</button><button type="button" class="tj-seta" data-passo="1" aria-label="Próxima foto">›</button></div></div>
+                    
+                </div>
+                
+                
+            </div>
+        </li>
+        
+        
+        
+        <li class="tj-marco" id="cetesc" data-cat="form">
+            <h2 class="tj-h"><button type="button" class="tj-cab" aria-expanded="false" aria-controls="d-cetesc">
+                <span class="tj-bola"><img src="/static/img/trajetoria/capa-cetesc.webp" alt="" width="94" height="94" loading="lazy"></span>
+                <span>
+                    <span class="tj-ano">2014</span>
+                    <span class="tj-nome">CETESC</span>
+                    <span class="tj-curto">Foi aqui que a segurança virou profissão.</span>
+                    <span class="tj-mais">1 foto<i></i></span>
+                </span>
+            </button></h2>
+            <div class="tj-det" id="d-cetesc">
+                <p class="tj-per">Itabirito (MG) • concluído em 2014</p>
+                <p class="tj-cargo">Técnico em Segurança do Trabalho</p>
+                <p>Dois anos e meio de curso. Com três meses de aula, já tinha sido aprovado no estágio da Vale.</p><p>Em julho de 2013, na Radical Center, em Contagem, tive meu primeiro contato com o combate a incêndio. Nove anos depois, eu estaria do outro lado, formando uma brigada.</p>
+                
+                
+                
+                <div class="tj-galeria">
+                    <div class="tj-trilho tj-uma" tabindex="0" aria-label="Fotos: CETESC">
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Curso de prevenção e combate a incêndio e primeiros socorros. Radical Center, Contagem, julho de 2013."><img src="/static/img/trajetoria/cetesc-01.webp" alt="Curso de prevenção e combate a incêndio e primeiros socorros. Radical Center, Contagem, julho de 2013." width="720" height="645" loading="lazy"></button>
+                            <figcaption>Curso de prevenção e combate a incêndio e primeiros socorros. Radical Center, Contagem, julho de 2013.</figcaption>
+                        </figure>
+                        
+                    </div>
+                    
+                </div>
+                
+                <p class="tj-lig"><a class="btn-link" href="#bombeiro">Veja onde isso chegou</a></p>
+            </div>
+        </li>
+        
+        
+        
+        <li class="tj-marco" id="vigiai" data-cat="tec">
+            <h2 class="tj-h"><button type="button" class="tj-cab" aria-expanded="false" aria-controls="d-vigiai">
+                <span class="tj-bola"><img src="/static/img/trajetoria/capa-vigiai.webp" alt="" width="94" height="94" loading="lazy"></span>
+                <span>
+                    <span class="tj-ano">Até 2020</span>
+                    <span class="tj-nome">Vigiai Segurança Eletrônica</span>
+                    <span class="tj-curto">Câmeras, alarmes e cercas, com equipe própria e central de monitoramento.</span>
+                    <span class="tj-mais">7 fotos<i></i></span>
+                </span>
+            </button></h2>
+            <div class="tj-det" id="d-vigiai">
+                <p class="tj-per">Empresa formalizada em 2013 • atuação até 2020 • Itabirito, Inconfidentes e Grande BH</p>
+                <p class="tj-cargo">Fundador • Revendedor autorizado Intelbras</p>
+                <p>A Vigiai nasceu da SMA Informática: a mesma empresa e o mesmo laboratório, agora com foco em segurança eletrônica.</p><p>Projetei e instalei sistemas completos de segurança eletrônica para casas, comércios e empresas, com equipe própria.</p>
+                
+                <div class="tj-destaque">
+                    <h3>32 câmeras em uma tela</h3>
+                    <p>Em 2019, montei a central de um supermercado com três gravadores e 32 câmeras reunidas em uma única tela.</p>
+                    
+                </div>
+                
+                <ul class="tj-pontos"><li>CFTV, alarme, cerca elétrica, concertina e portão eletrônico</li><li>Especialização nas linhas Intelbras e JFL</li><li>Central de monitoramento própria para clientes mensalistas</li></ul>
+                
+                <div class="tj-galeria">
+                    <div class="tj-trilho" tabindex="0" aria-label="Fotos: Vigiai Segurança Eletrônica">
+                        
+                        <figure class="tj-foto tj-inteira">
+                            <button type="button" aria-label="Ampliar foto: Instalação e ajuste de câmera em loja."><img src="/static/img/trajetoria/vigiai-01.webp" alt="Instalação e ajuste de câmera em loja." width="767" height="900" loading="lazy"></button>
+                            <figcaption>Instalação e ajuste de câmera em loja.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Câmera e sensor instalados em residência, com trabalho em altura."><img src="/static/img/trajetoria/vigiai-02.webp" alt="Câmera e sensor instalados em residência, com trabalho em altura." width="720" height="720" loading="lazy"></button>
+                            <figcaption>Câmera e sensor instalados em residência, com trabalho em altura.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Supermercado Pedrosa, um dos clientes atendidos."><img src="/static/img/trajetoria/vigiai-03.webp" alt="Supermercado Pedrosa, um dos clientes atendidos." width="196" height="183" loading="lazy"></button>
+                            <figcaption>Supermercado Pedrosa, um dos clientes atendidos.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Instalação de concertina sobre o muro."><img src="/static/img/trajetoria/vigiai-04.webp" alt="Instalação de concertina sobre o muro." width="900" height="675" loading="lazy"></button>
+                            <figcaption>Instalação de concertina sobre o muro.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: O resultado, visto por dentro da espiral."><img src="/static/img/trajetoria/vigiai-05.webp" alt="O resultado, visto por dentro da espiral." width="900" height="675" loading="lazy"></button>
+                            <figcaption>O resultado, visto por dentro da espiral.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto tj-inteira">
+                            <button type="button" aria-label="Ampliar foto: O laboratório e escritório da Vigiai."><img src="/static/img/trajetoria/vigiai-06.webp" alt="O laboratório e escritório da Vigiai." width="675" height="900" loading="lazy"></button>
+                            <figcaption>O laboratório e escritório da Vigiai.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto tj-inteira">
+                            <button type="button" aria-label="Ampliar foto: Folheto da marca."><img src="/static/img/trajetoria/vigiai-07.webp" alt="Folheto da marca." width="642" height="900" loading="lazy"></button>
+                            <figcaption>Folheto da marca.</figcaption>
+                        </figure>
+                        
+                    </div>
+                    
+                    <div class="tj-pag"><span>1 de 7</span><div><button type="button" class="tj-seta" data-passo="-1" aria-label="Foto anterior" disabled>‹</button><button type="button" class="tj-seta" data-passo="1" aria-label="Próxima foto">›</button></div></div>
+                    
+                </div>
+                
+                
+            </div>
+        </li>
+        
+        
+        
+        <li class="tj-marco tj-peq" id="registro" data-cat="form">
+            <h2 class="tj-h"><button type="button" class="tj-cab" aria-expanded="false" aria-controls="d-registro">
+                <span class="tj-bola"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v17H6z M9 2.5h6v3H9z M9 11h6 M9 15h6"/></svg></span>
+                <span>
+                    <span class="tj-ano">2018</span>
+                    <span class="tj-nome">Registro profissional no Ministério do Trabalho</span>
+                    <span class="tj-curto">Habilitado para exercer a profissão em todo o país.</span>
+                    <span class="tj-mais">Ler mais<i></i></span>
+                </span>
+            </button></h2>
+            <div class="tj-det" id="d-registro">
+                <p class="tj-per">Julho de 2018</p>
+                <p class="tj-cargo">Técnico em Segurança do Trabalho</p>
+                <p>Com o registro, a formação do CETESC virou habilitação oficial. O passo seguinte viria dois anos depois.</p>
+                
+                
+                
+                
+            </div>
+        </li>
+        
+        
+        
+        <li class="tj-virada" data-cat="seg tec"><b>2020</b><p>Depois de anos empreendendo em tecnologia e segurança eletrônica, a pandemia mudou o mercado. Já formado, transformei a crise em oportunidade e entrei de vez na Segurança do Trabalho.</p></li>
+        
+        
+        
+        <li class="tj-marco" id="torres" data-cat="seg">
+            <h2 class="tj-h"><button type="button" class="tj-cab" aria-expanded="false" aria-controls="d-torres">
+                <span class="tj-bola"><img src="/static/img/trajetoria/capa-torres.webp" alt="" width="94" height="94" loading="lazy"></span>
+                <span>
+                    <span class="tj-ano">2020</span>
+                    <span class="tj-nome">Torres Construções</span>
+                    <span class="tj-curto">Obra civil de subestação elétrica, em plena pandemia. Nenhum acidente no período.</span>
+                    <span class="tj-mais">4 fotos<i></i></span>
+                </span>
+            </button></h2>
+            <div class="tj-det" id="d-torres">
+                <p class="tj-per">Agosto a outubro de 2020 • Ouro Preto (MG)</p>
+                <p class="tj-cargo">Técnico em Segurança do Trabalho</p>
+                <p>Gestão completa de segurança, do escritório ao campo, na obra civil da subestação elétrica do cliente Ferro+ Mineração. Equipe de 21 pessoas, na pandemia, em cliente de grau de risco 4.</p>
+                
+                <div class="tj-destaque">
+                    <h3>Nenhum acidente no período</h3>
+                    <p>Rotina de DDS, APR, permissão de trabalho e inspeções na frente de serviço.</p>
+                    
+                </div>
+                
+                <ul class="tj-pontos"><li>Mobilização de pessoas, veículos e equipamentos de içar</li><li>PGR, PCMSO, integração e crachás</li><li>Treinamentos, entrega de EPI e controles da Covid-19</li><li>Indicadores proativos e reuniões de SSO</li></ul>
+                
+                <div class="tj-galeria">
+                    <div class="tj-trilho" tabindex="0" aria-label="Fotos: Torres Construções">
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Canaletas em alvenaria em construção."><img src="/static/img/trajetoria/torres-01.webp" alt="Canaletas em alvenaria em construção." width="900" height="675" loading="lazy"></button>
+                            <figcaption>Canaletas em alvenaria em construção.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Parede de alvenaria erguida na área da subestação."><img src="/static/img/trajetoria/torres-02.webp" alt="Parede de alvenaria erguida na área da subestação." width="900" height="675" loading="lazy"></button>
+                            <figcaption>Parede de alvenaria erguida na área da subestação.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto tj-inteira">
+                            <button type="button" aria-label="Ampliar foto: Vista panorâmica da obra."><img src="/static/img/trajetoria/torres-03.webp" alt="Vista panorâmica da obra." width="900" height="149" loading="lazy"></button>
+                            <figcaption>Vista panorâmica da obra.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: No escritório da obra, cuidando da documentação."><img src="/static/img/trajetoria/torres-04.webp" alt="No escritório da obra, cuidando da documentação." width="900" height="888" loading="lazy"></button>
+                            <figcaption>No escritório da obra, cuidando da documentação.</figcaption>
+                        </figure>
+                        
+                    </div>
+                    
+                    <div class="tj-pag"><span>1 de 4</span><div><button type="button" class="tj-seta" data-passo="-1" aria-label="Foto anterior" disabled>‹</button><button type="button" class="tj-seta" data-passo="1" aria-label="Próxima foto">›</button></div></div>
+                    
+                </div>
+                
+                
+            </div>
+        </li>
+        
+        
+        
+        <li class="tj-marco" id="lyon" data-cat="seg">
+            <h2 class="tj-h"><button type="button" class="tj-cab" aria-expanded="false" aria-controls="d-lyon">
+                <span class="tj-bola"><img src="/static/img/trajetoria/capa-lyon.webp" alt="" width="94" height="94" loading="lazy"></span>
+                <span>
+                    <span class="tj-ano">2020</span>
+                    <span class="tj-nome">Lyon Engenharia</span>
+                    <span class="tj-curto">Cobertura de férias dos supervisores.</span>
+                    <span class="tj-mais">3 fotos<i></i></span>
+                </span>
+            </button></h2>
+            <div class="tj-det" id="d-lyon">
+                <p class="tj-per">Novembro a dezembro de 2020</p>
+                <p class="tj-cargo">Supervisor administrativo</p>
+                <p>Contrato curto, cobrindo as férias dos supervisores.</p>
+                
+                
+                
+                <div class="tj-galeria">
+                    <div class="tj-trilho" tabindex="0" aria-label="Fotos: Lyon Engenharia">
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Em campo, ao lado da caminhonete, em dezembro de 2020."><img src="/static/img/trajetoria/lyon-01.webp" alt="Em campo, ao lado da caminhonete, em dezembro de 2020." width="900" height="675" loading="lazy"></button>
+                            <figcaption>Em campo, ao lado da caminhonete, em dezembro de 2020.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto tj-inteira">
+                            <button type="button" aria-label="Ampliar foto: No carro, de máscara e cinto: era plena pandemia."><img src="/static/img/trajetoria/lyon-02.webp" alt="No carro, de máscara e cinto: era plena pandemia." width="675" height="900" loading="lazy"></button>
+                            <figcaption>No carro, de máscara e cinto: era plena pandemia.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto tj-inteira">
+                            <button type="button" aria-label="Ampliar foto: Novembro de 2020, dias antes de começar na Lyon."><img src="/static/img/trajetoria/lyon-03.webp" alt="Novembro de 2020, dias antes de começar na Lyon." width="675" height="900" loading="lazy"></button>
+                            <figcaption>Novembro de 2020, dias antes de começar na Lyon.</figcaption>
+                        </figure>
+                        
+                    </div>
+                    
+                    <div class="tj-pag"><span>1 de 3</span><div><button type="button" class="tj-seta" data-passo="-1" aria-label="Foto anterior" disabled>‹</button><button type="button" class="tj-seta" data-passo="1" aria-label="Próxima foto">›</button></div></div>
+                    
+                </div>
+                
+                
+            </div>
+        </li>
+        
+        
+        
+        <li class="tj-marco" id="fagundes" data-cat="seg">
+            <h2 class="tj-h"><button type="button" class="tj-cab" aria-expanded="false" aria-controls="d-fagundes">
+                <span class="tj-bola"><img src="/static/img/trajetoria/capa-fagundes.webp" alt="" width="94" height="94" loading="lazy"></span>
+                <span>
+                    <span class="tj-ano">2021</span>
+                    <span class="tj-nome">Fagundes Construção e Mineração</span>
+                    <span class="tj-curto">Uma brigada do zero, com prazo curto: três turnos, três minas.</span>
+                    <span class="tj-mais">16 fotos<i></i></span>
+                </span>
+            </button></h2>
+            <div class="tj-det" id="d-fagundes">
+                <p class="tj-per">Maio de 2021 a abril de 2023</p>
+                <p class="tj-cargo">Técnico em Segurança do Trabalho II e III (Sênior)</p>
+                <p>Atuação nas minas Miguel Burnier, Várzea do Lopes e Várzea do Lopes Norte.</p>
+                
+                <div class="tj-destaque">
+                    <h3>Uma brigada do zero, com prazo curto</h3>
+                    <p>A empresa precisava formar a brigada orgânica e apresentá-la ao cliente, a Gerdau. Assumi o desafio:</p>
+                    <ol><li><strong>Me preparei:</strong> pedi folga e fiz a formação de Bombeiro Civil.</li><li><strong>Criei a ferramenta:</strong> desenvolvi uma plataforma EAD própria para a parte teórica.</li><li><strong>Mobilizei:</strong> abri inscrições para voluntários nos grupos da empresa.</li><li><strong>Selecionei:</strong> fiz a triagem, com atestado médico de aptidão.</li><li><strong>Treinei:</strong> voltei formado e ministrei a teoria e as aulas práticas, nos três turnos e nas três minas.</li></ol>
+                </div>
+                
+                <ul class="tj-pontos"><li>Projeto e instalação do sistema de câmeras, usado também para gravar treinamentos e a prova da brigada</li><li>Eleição da CIPAMIN 2021 e SIPATMIN</li><li>Integração, DDS e inspeções</li></ul>
+                
+                <div class="tj-galeria">
+                    <div class="tj-trilho" tabindex="0" aria-label="Fotos: Fagundes Construção e Mineração">
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Orientando o jato d&#39;água no treinamento noturno da brigada."><img src="/static/img/trajetoria/fagundes-01.webp" alt="Orientando o jato d&#39;água no treinamento noturno da brigada." width="900" height="650" loading="lazy"></button>
+                            <figcaption>Orientando o jato d&#39;água no treinamento noturno da brigada.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Explicando o funcionamento do hidrante."><img src="/static/img/trajetoria/fagundes-02.webp" alt="Explicando o funcionamento do hidrante." width="900" height="690" loading="lazy"></button>
+                            <figcaption>Explicando o funcionamento do hidrante.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Prática com mangueira na oficina."><img src="/static/img/trajetoria/fagundes-03.webp" alt="Prática com mangueira na oficina." width="900" height="540" loading="lazy"></button>
+                            <figcaption>Prática com mangueira na oficina.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Brigadistas em combate com linha de água."><img src="/static/img/trajetoria/fagundes-04.webp" alt="Brigadistas em combate com linha de água." width="900" height="675" loading="lazy"></button>
+                            <figcaption>Brigadistas em combate com linha de água.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Combate a princípio de incêndio com extintores."><img src="/static/img/trajetoria/fagundes-05.webp" alt="Combate a princípio de incêndio com extintores." width="900" height="525" loading="lazy"></button>
+                            <figcaption>Combate a princípio de incêndio com extintores.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Prática com extintores."><img src="/static/img/trajetoria/fagundes-06.webp" alt="Prática com extintores." width="900" height="675" loading="lazy"></button>
+                            <figcaption>Prática com extintores.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Uma das turmas formadas."><img src="/static/img/trajetoria/fagundes-07.webp" alt="Uma das turmas formadas." width="768" height="615" loading="lazy"></button>
+                            <figcaption>Uma das turmas formadas.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Turma da noite alinhada para a prática com extintores."><img src="/static/img/trajetoria/fagundes-08.webp" alt="Turma da noite alinhada para a prática com extintores." width="900" height="757" loading="lazy"></button>
+                            <figcaption>Turma da noite alinhada para a prática com extintores.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: DDS noturno com os motoristas."><img src="/static/img/trajetoria/fagundes-09.webp" alt="DDS noturno com os motoristas." width="900" height="506" loading="lazy"></button>
+                            <figcaption>DDS noturno com os motoristas.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Encontro com a equipe no turno da noite."><img src="/static/img/trajetoria/fagundes-10.webp" alt="Encontro com a equipe no turno da noite." width="720" height="383" loading="lazy"></button>
+                            <figcaption>Encontro com a equipe no turno da noite.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Preparando as câmeras do projeto de CFTV."><img src="/static/img/trajetoria/fagundes-11.webp" alt="Preparando as câmeras do projeto de CFTV." width="900" height="675" loading="lazy"></button>
+                            <figcaption>Preparando as câmeras do projeto de CFTV.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Câmeras configuradas, prontas para a instalação."><img src="/static/img/trajetoria/fagundes-12.webp" alt="Câmeras configuradas, prontas para a instalação." width="720" height="396" loading="lazy"></button>
+                            <figcaption>Câmeras configuradas, prontas para a instalação.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto tj-inteira">
+                            <button type="button" aria-label="Ampliar foto: Câmera instalada em poste."><img src="/static/img/trajetoria/fagundes-13.webp" alt="Câmera instalada em poste." width="360" height="392" loading="lazy"></button>
+                            <figcaption>Câmera instalada em poste.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: DDS na oficina, com distanciamento."><img src="/static/img/trajetoria/fagundes-14.webp" alt="DDS na oficina, com distanciamento." width="900" height="641" loading="lazy"></button>
+                            <figcaption>DDS na oficina, com distanciamento.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto tj-inteira">
+                            <button type="button" aria-label="Ampliar foto: Apuração dos votos da CIPAMIN 2021."><img src="/static/img/trajetoria/fagundes-15.webp" alt="Apuração dos votos da CIPAMIN 2021." width="675" height="900" loading="lazy"></button>
+                            <figcaption>Apuração dos votos da CIPAMIN 2021.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Perfuratrizes em operação na mina."><img src="/static/img/trajetoria/fagundes-16.webp" alt="Perfuratrizes em operação na mina." width="900" height="506" loading="lazy"></button>
+                            <figcaption>Perfuratrizes em operação na mina.</figcaption>
+                        </figure>
+                        
+                    </div>
+                    
+                    <div class="tj-pag"><span>1 de 16</span><div><button type="button" class="tj-seta" data-passo="-1" aria-label="Foto anterior" disabled>‹</button><button type="button" class="tj-seta" data-passo="1" aria-label="Próxima foto">›</button></div></div>
+                    
+                </div>
+                
+                
+            </div>
+        </li>
+        
+        
+        
+        <li class="tj-marco" id="bombeiro" data-cat="form">
+            <h2 class="tj-h"><button type="button" class="tj-cab" aria-expanded="false" aria-controls="d-bombeiro">
+                <span class="tj-bola"><img src="/static/img/trajetoria/capa-bombeiro.webp" alt="" width="94" height="94" loading="lazy"></span>
+                <span>
+                    <span class="tj-ano">2022</span>
+                    <span class="tj-nome">Formação de Bombeiro Civil</span>
+                    <span class="tj-curto">Uma formação com destino certo: treinar a brigada dentro da mina.</span>
+                    <span class="tj-mais">9 fotos<i></i></span>
+                </span>
+            </button></h2>
+            <div class="tj-det" id="d-bombeiro">
+                <p class="tj-per">Escola Preservar, Santa Luzia (MG)</p>
+                <p class="tj-cargo">Bombeiro Civil e Instrutor de Brigada Orgânica • registro no CBMMG</p>
+                <p>Busquei essa formação com um objetivo: treinar a brigada orgânica dentro da própria planta, alinhado à Portaria nº 51 do Corpo de Bombeiros de Minas Gerais. O que pratiquei na escola, levei para as três minas da Fagundes.</p>
+                
+                <ul class="tj-pontos"><li>Combate a incêndio com linhas de mangueira e extintores</li><li>Primeiros socorros e reanimação</li><li>Imobilização e transporte de vítimas</li></ul>
+                
+                <div class="tj-galeria">
+                    <div class="tj-trilho" tabindex="0" aria-label="Fotos: Formação de Bombeiro Civil">
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Três linhas de mangueira em ação ao mesmo tempo."><img src="/static/img/trajetoria/bombeiro-01.webp" alt="Três linhas de mangueira em ação ao mesmo tempo." width="900" height="675" loading="lazy"></button>
+                            <figcaption>Três linhas de mangueira em ação ao mesmo tempo.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: À frente da linha de mangueira, no combate com jato em leque."><img src="/static/img/trajetoria/bombeiro-02.webp" alt="À frente da linha de mangueira, no combate com jato em leque." width="768" height="788" loading="lazy"></button>
+                            <figcaption>À frente da linha de mangueira, no combate com jato em leque.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto tj-inteira">
+                            <button type="button" aria-label="Ampliar foto: Combate em posição ajoelhada, com o instrutor ao lado."><img src="/static/img/trajetoria/bombeiro-03.webp" alt="Combate em posição ajoelhada, com o instrutor ao lado." width="768" height="819" loading="lazy"></button>
+                            <figcaption>Combate em posição ajoelhada, com o instrutor ao lado.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto tj-inteira">
+                            <button type="button" aria-label="Ampliar foto: Prática de curativo, com os materiais de primeiros socorros."><img src="/static/img/trajetoria/bombeiro-04.webp" alt="Prática de curativo, com os materiais de primeiros socorros." width="675" height="900" loading="lazy"></button>
+                            <figcaption>Prática de curativo, com os materiais de primeiros socorros.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto tj-inteira">
+                            <button type="button" aria-label="Ampliar foto: Simulado de reanimação, com ventilação e desfibrilador."><img src="/static/img/trajetoria/bombeiro-05.webp" alt="Simulado de reanimação, com ventilação e desfibrilador." width="724" height="900" loading="lazy"></button>
+                            <figcaption>Simulado de reanimação, com ventilação e desfibrilador.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Imobilização completa em prancha."><img src="/static/img/trajetoria/bombeiro-06.webp" alt="Imobilização completa em prancha." width="900" height="473" loading="lazy"></button>
+                            <figcaption>Imobilização completa em prancha.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto tj-inteira">
+                            <button type="button" aria-label="Ampliar foto: Aula no hidrante."><img src="/static/img/trajetoria/bombeiro-07.webp" alt="Aula no hidrante." width="768" height="820" loading="lazy"></button>
+                            <figcaption>Aula no hidrante.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Aula na casa de bombas."><img src="/static/img/trajetoria/bombeiro-08.webp" alt="Aula na casa de bombas." width="900" height="675" loading="lazy"></button>
+                            <figcaption>Aula na casa de bombas.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: A turma com os instrutores."><img src="/static/img/trajetoria/bombeiro-09.webp" alt="A turma com os instrutores." width="900" height="505" loading="lazy"></button>
+                            <figcaption>A turma com os instrutores.</figcaption>
+                        </figure>
+                        
+                    </div>
+                    
+                    <div class="tj-pag"><span>1 de 9</span><div><button type="button" class="tj-seta" data-passo="-1" aria-label="Foto anterior" disabled>‹</button><button type="button" class="tj-seta" data-passo="1" aria-label="Próxima foto">›</button></div></div>
+                    
+                </div>
+                
+                <p class="tj-lig"><a class="btn-link" href="#fagundes">Veja a brigada que nasceu daqui</a></p>
+            </div>
+        </li>
+        
+        
+        
+        <li class="tj-marco" id="geosol" data-cat="seg">
+            <h2 class="tj-h"><button type="button" class="tj-cab" aria-expanded="false" aria-controls="d-geosol">
+                <span class="tj-bola"><img src="/static/img/trajetoria/capa-geosol.webp" alt="" width="94" height="94" loading="lazy"></span>
+                <span>
+                    <span class="tj-ano">2023</span>
+                    <span class="tj-nome">Geosol, Geologia e Sondagens</span>
+                    <span class="tj-curto">Um risco visto a tempo e uma equipe reconhecida pela Vale.</span>
+                    <span class="tj-mais">10 fotos<i></i></span>
+                </span>
+            </button></h2>
+            <div class="tj-det" id="d-geosol">
+                <p class="tj-per">Maio de 2023 a agosto de 2024</p>
+                <p class="tj-cargo">Técnico em Segurança do Trabalho I</p>
+                <p>Segurança em frentes de pesquisa mineral e perfuração de poços: Jardim Canadá, Conceição do Mato Dentro e Itabira.</p>
+                
+                <div class="tj-destaque">
+                    <h3>Bloco solto na crista do talude</h3>
+                    <p>Em uma inspeção de campo, identifiquei um bloco solto na crista do talude. A atividade foi paralisada e, junto com a Vale, foram tomadas as medidas para retirá-lo. O trabalho só voltou com o risco eliminado. A equipe foi reconhecida pela Vale no 3º PAR, em agosto de 2023, com nota 94,20.</p>
+                    
+                </div>
+                
+                <ul class="tj-pontos"><li>Início da faculdade de Análise e Desenvolvimento de Sistemas, na UniCesumar</li><li>Campanha de conscientização: vestido de morte, lembrei à equipe que ela só precisa de um momento de distração</li><li>Simulados de emergência ambiental</li><li>Revisão de ART, mobilização de pessoas e equipamentos e inspeção de ferramentas</li></ul>
+                
+                <div class="tj-galeria">
+                    <div class="tj-trilho" tabindex="0" aria-label="Fotos: Geosol, Geologia e Sondagens">
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Com a equipe, na frente de sondagem."><img src="/static/img/trajetoria/geosol-01.webp" alt="Com a equipe, na frente de sondagem." width="736" height="720" loading="lazy"></button>
+                            <figcaption>Com a equipe, na frente de sondagem.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: O reconhecimento da Vale à equipe, no 3º Programa de Atitude Responsável."><img src="/static/img/trajetoria/geosol-02.webp" alt="O reconhecimento da Vale à equipe, no 3º Programa de Atitude Responsável." width="900" height="583" loading="lazy"></button>
+                            <figcaption>O reconhecimento da Vale à equipe, no 3º Programa de Atitude Responsável.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Entrega do reconhecimento, na reunião do PAR."><img src="/static/img/trajetoria/geosol-03.webp" alt="Entrega do reconhecimento, na reunião do PAR." width="900" height="604" loading="lazy"></button>
+                            <figcaption>Entrega do reconhecimento, na reunião do PAR.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Conversa de segurança ao pé do talude."><img src="/static/img/trajetoria/geosol-04.webp" alt="Conversa de segurança ao pé do talude." width="900" height="900" loading="lazy"></button>
+                            <figcaption>Conversa de segurança ao pé do talude.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Vestido de morte, na campanha de conscientização: ela só precisa de um momento de distração."><img src="/static/img/trajetoria/geosol-05.webp" alt="Vestido de morte, na campanha de conscientização: ela só precisa de um momento de distração." width="900" height="720" loading="lazy"></button>
+                            <figcaption>Vestido de morte, na campanha de conscientização: ela só precisa de um momento de distração.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto tj-inteira">
+                            <button type="button" aria-label="Ampliar foto: Acompanhando a sonda em operação."><img src="/static/img/trajetoria/geosol-06.webp" alt="Acompanhando a sonda em operação." width="550" height="900" loading="lazy"></button>
+                            <figcaption>Acompanhando a sonda em operação.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Prática de contenção de vazamento."><img src="/static/img/trajetoria/geosol-07.webp" alt="Prática de contenção de vazamento." width="900" height="900" loading="lazy"></button>
+                            <figcaption>Prática de contenção de vazamento.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Ferramentas inspecionadas, com a cor do mês."><img src="/static/img/trajetoria/geosol-08.webp" alt="Ferramentas inspecionadas, com a cor do mês." width="900" height="900" loading="lazy"></button>
+                            <figcaption>Ferramentas inspecionadas, com a cor do mês.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto tj-inteira">
+                            <button type="button" aria-label="Ampliar foto: Sonda montada, pronta para operar."><img src="/static/img/trajetoria/geosol-09.webp" alt="Sonda montada, pronta para operar." width="750" height="900" loading="lazy"></button>
+                            <figcaption>Sonda montada, pronta para operar.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto tj-inteira">
+                            <button type="button" aria-label="Ampliar foto: Detalhe da perfuração."><img src="/static/img/trajetoria/geosol-10.webp" alt="Detalhe da perfuração." width="675" height="900" loading="lazy"></button>
+                            <figcaption>Detalhe da perfuração.</figcaption>
+                        </figure>
+                        
+                    </div>
+                    
+                    <div class="tj-pag"><span>1 de 10</span><div><button type="button" class="tj-seta" data-passo="-1" aria-label="Foto anterior" disabled>‹</button><button type="button" class="tj-seta" data-passo="1" aria-label="Próxima foto">›</button></div></div>
+                    
+                </div>
+                
+                
+            </div>
+        </li>
+        
+        
+        
+        <li class="tj-marco" id="brasil-minerais" data-cat="seg">
+            <h2 class="tj-h"><button type="button" class="tj-cab" aria-expanded="false" aria-controls="d-brasil-minerais">
+                <span class="tj-bola"><img src="/static/img/trajetoria/capa-brasil-minerais.webp" alt="" width="94" height="94" loading="lazy"></span>
+                <span>
+                    <span class="tj-ano">2024</span>
+                    <span class="tj-nome">Brasil Minerais</span>
+                    <span class="tj-curto">Pesquisa de manganês no Pará, da primeira amostra ao painel ao vivo.</span>
+                    <span class="tj-mais">12 fotos<i></i></span>
+                </span>
+            </button></h2>
+            <div class="tj-det" id="d-brasil-minerais">
+                <p class="tj-per">Outubro de 2024 a agosto de 2025 • Cumaru do Norte (PA)</p>
+                <p class="tj-cargo">Analista de Segurança do Trabalho</p>
+                <p>Acompanhei o projeto desde o reconhecimento da área, ao lado da equipe de geologia, em três fases: coleta de solo em toda a extensão, sonda RC e trado mecânico.</p>
+                
+                <div class="tj-destaque">
+                    <h3>Análise metro a metro, ao vivo</h3>
+                    <p>Desenvolvi um programa que melhorou a leitura do XRF, o aparelho que mede a qualidade do manganês. Os resultados iam para um painel acompanhado ao vivo por parceiros na Índia.</p>
+                    
+                </div>
+                
+                <ul class="tj-pontos"><li>Segurança em campo, em área remota</li><li>PGR, auditorias internas, entrega de EPI e treinamentos</li><li>Apoio aos processos na ANM e no órgão ambiental</li></ul>
+                
+                <div class="tj-galeria">
+                    <div class="tj-trilho" tabindex="0" aria-label="Fotos: Brasil Minerais">
+                        
+                        <figure class="tj-foto tj-inteira">
+                            <button type="button" aria-label="Ampliar foto: A caminho do Pará."><img src="/static/img/trajetoria/brasil-minerais-01.webp" alt="A caminho do Pará." width="675" height="900" loading="lazy"></button>
+                            <figcaption>A caminho do Pará.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto tj-inteira">
+                            <button type="button" aria-label="Ampliar foto: Reconhecimento da área, em Cumaru do Norte."><img src="/static/img/trajetoria/brasil-minerais-02.webp" alt="Reconhecimento da área, em Cumaru do Norte." width="600" height="900" loading="lazy"></button>
+                            <figcaption>Reconhecimento da área, em Cumaru do Norte.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Alinhamento com a equipe antes de entrar em campo."><img src="/static/img/trajetoria/brasil-minerais-03.webp" alt="Alinhamento com a equipe antes de entrar em campo." width="900" height="608" loading="lazy"></button>
+                            <figcaption>Alinhamento com a equipe antes de entrar em campo.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Com a equipe de campo, em outubro de 2024."><img src="/static/img/trajetoria/brasil-minerais-04.webp" alt="Com a equipe de campo, em outubro de 2024." width="900" height="628" loading="lazy"></button>
+                            <figcaption>Com a equipe de campo, em outubro de 2024.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto tj-inteira">
+                            <button type="button" aria-label="Ampliar foto: Coleta de amostra de solo na mata."><img src="/static/img/trajetoria/brasil-minerais-05.webp" alt="Coleta de amostra de solo na mata." width="844" height="900" loading="lazy"></button>
+                            <figcaption>Coleta de amostra de solo na mata.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto tj-inteira">
+                            <button type="button" aria-label="Ampliar foto: Entrega de uniforme e EPI."><img src="/static/img/trajetoria/brasil-minerais-06.webp" alt="Entrega de uniforme e EPI." width="750" height="900" loading="lazy"></button>
+                            <figcaption>Entrega de uniforme e EPI.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Vista da área de pesquisa."><img src="/static/img/trajetoria/brasil-minerais-07.webp" alt="Vista da área de pesquisa." width="900" height="675" loading="lazy"></button>
+                            <figcaption>Vista da área de pesquisa.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Sonda RC em operação."><img src="/static/img/trajetoria/brasil-minerais-08.webp" alt="Sonda RC em operação." width="900" height="675" loading="lazy"></button>
+                            <figcaption>Sonda RC em operação.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Amostras organizadas para análise."><img src="/static/img/trajetoria/brasil-minerais-09.webp" alt="Amostras organizadas para análise." width="900" height="675" loading="lazy"></button>
+                            <figcaption>Amostras organizadas para análise.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto tj-inteira">
+                            <button type="button" aria-label="Ampliar foto: Leitura das amostras com o XRF."><img src="/static/img/trajetoria/brasil-minerais-10.webp" alt="Leitura das amostras com o XRF." width="674" height="900" loading="lazy"></button>
+                            <figcaption>Leitura das amostras com o XRF.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto tj-inteira">
+                            <button type="button" aria-label="Ampliar foto: No laboratório, ao lado do XRF na estação de leitura."><img src="/static/img/trajetoria/brasil-minerais-11.webp" alt="No laboratório, ao lado do XRF na estação de leitura." width="675" height="900" loading="lazy"></button>
+                            <figcaption>No laboratório, ao lado do XRF na estação de leitura.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Equipe do trado mecânico, na terceira fase."><img src="/static/img/trajetoria/brasil-minerais-12.webp" alt="Equipe do trado mecânico, na terceira fase." width="900" height="537" loading="lazy"></button>
+                            <figcaption>Equipe do trado mecânico, na terceira fase.</figcaption>
+                        </figure>
+                        
+                    </div>
+                    
+                    <div class="tj-pag"><span>1 de 12</span><div><button type="button" class="tj-seta" data-passo="-1" aria-label="Foto anterior" disabled>‹</button><button type="button" class="tj-seta" data-passo="1" aria-label="Próxima foto">›</button></div></div>
+                    
+                </div>
+                
+                
+            </div>
+        </li>
+        
+        
+        
+        <li class="tj-marco" id="brito" data-cat="seg">
+            <h2 class="tj-h"><button type="button" class="tj-cab" aria-expanded="false" aria-controls="d-brito">
+                <span class="tj-bola"><img src="/static/img/trajetoria/capa-brito.webp" alt="" width="94" height="94" loading="lazy"></span>
+                <span>
+                    <span class="tj-ano">2025</span>
+                    <span class="tj-nome">Brito Serviços e Locações</span>
+                    <span class="tj-curto">Turno da noite e um Kaizen que levou luz para onde faltava.</span>
+                    <span class="tj-mais">7 fotos<i></i></span>
+                </span>
+            </button></h2>
+            <div class="tj-det" id="d-brito">
+                <p class="tj-per">Setembro de 2025 a agosto de 2026 • Itabirito (MG)</p>
+                <p class="tj-cargo">Técnico em Segurança do Trabalho Pleno</p>
+                <p>Segurança em operação de mineração, no turno da noite.</p>
+                
+                <div class="tj-destaque">
+                    <h3>Kaizen da iluminação</h3>
+                    <p>O borracheiro relatou que o corredor entre dois caminhões ficava escuro na hora de apertar as rodas. Apresentei uma solução simples: lanterna de LED sem fio, com tripé e power bank.</p>
+                    
+                </div>
+                
+                <ul class="tj-pontos"><li>Prevenção da fadiga ao volante</li><li>SIPATMIN 2025, com óculos que simulam embriaguez</li><li>DDS noturno e acompanhamento de motoristas</li></ul>
+                
+                <div class="tj-galeria">
+                    <div class="tj-trilho" tabindex="0" aria-label="Fotos: Brito Serviços e Locações">
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: DDS com os motoristas no início do turno."><img src="/static/img/trajetoria/brito-01.webp" alt="DDS com os motoristas no início do turno." width="900" height="625" loading="lazy"></button>
+                            <figcaption>DDS com os motoristas no início do turno.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto tj-inteira">
+                            <button type="button" aria-label="Ampliar foto: Antes: o aperto das rodas quase no escuro."><img src="/static/img/trajetoria/brito-02.webp" alt="Antes: o aperto das rodas quase no escuro." width="703" height="900" loading="lazy"></button>
+                            <figcaption>Antes: o aperto das rodas quase no escuro.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: A solução: LED sem fio no tripé, entre os caminhões."><img src="/static/img/trajetoria/brito-03.webp" alt="A solução: LED sem fio no tripé, entre os caminhões." width="900" height="708" loading="lazy"></button>
+                            <figcaption>A solução: LED sem fio no tripé, entre os caminhões.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Na prática: o borracheiro trabalhando com luz."><img src="/static/img/trajetoria/brito-04.webp" alt="Na prática: o borracheiro trabalhando com luz." width="866" height="900" loading="lazy"></button>
+                            <figcaption>Na prática: o borracheiro trabalhando com luz.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto tj-inteira">
+                            <button type="button" aria-label="Ampliar foto: Entrega de material de conscientização."><img src="/static/img/trajetoria/brito-05.webp" alt="Entrega de material de conscientização." width="900" height="331" loading="lazy"></button>
+                            <figcaption>Entrega de material de conscientização.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Dinâmica com óculos que simulam embriaguez."><img src="/static/img/trajetoria/brito-06.webp" alt="Dinâmica com óculos que simulam embriaguez." width="900" height="773" loading="lazy"></button>
+                            <figcaption>Dinâmica com óculos que simulam embriaguez.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Verificação na cabine, durante a madrugada."><img src="/static/img/trajetoria/brito-07.webp" alt="Verificação na cabine, durante a madrugada." width="900" height="466" loading="lazy"></button>
+                            <figcaption>Verificação na cabine, durante a madrugada.</figcaption>
+                        </figure>
+                        
+                    </div>
+                    
+                    <div class="tj-pag"><span>1 de 7</span><div><button type="button" class="tj-seta" data-passo="-1" aria-label="Foto anterior" disabled>‹</button><button type="button" class="tj-seta" data-passo="1" aria-label="Próxima foto">›</button></div></div>
+                    
+                </div>
+                
+                
+            </div>
+        </li>
+        
+        
+        
+        <li class="tj-marco" id="itabirito-2026" data-cat="seg">
+            <h2 class="tj-h"><button type="button" class="tj-cab" aria-expanded="false" aria-controls="d-itabirito-2026">
+                <span class="tj-bola"><img src="/static/img/trajetoria/capa-itabirito-2026.webp" alt="" width="94" height="94" loading="lazy"></span>
+                <span>
+                    <span class="tj-ano">2026</span>
+                    <span class="tj-nome">Operação de mineração</span>
+                    <span class="tj-curto">Segurança no turno da noite e um sistema próprio de gestão.</span>
+                    <span class="tj-mais">3 fotos<i></i></span>
+                </span>
+            </button></h2>
+            <div class="tj-det" id="d-itabirito-2026">
+                <p class="tj-per">Agosto a dezembro de 2026 • Itabirito (MG)</p>
+                <p class="tj-cargo">Técnico em Segurança do Trabalho</p>
+                
+                
+                <div class="tj-destaque">
+                    <h3>Sistema próprio de gestão de SST</h3>
+                    <p>Desenvolvi um sistema que reúne DDS, inspeções, EPI, CIPA e relatório mensal, e que funciona mesmo sem internet.</p>
+                    
+                </div>
+                
+                <ul class="tj-pontos"><li>Acompanhamento de motoristas</li><li>Formação da CIPA</li><li>Campanhas de saúde e DDS</li></ul>
+                
+                <div class="tj-galeria">
+                    <div class="tj-trilho" tabindex="0" aria-label="Fotos: Operação de mineração">
+                        
+                        <figure class="tj-foto">
+                            <button type="button" aria-label="Ampliar foto: Acompanhamento de motorista no turno da noite."><img src="/static/img/trajetoria/itabirito-2026-01.webp" alt="Acompanhamento de motorista no turno da noite." width="900" height="492" loading="lazy"></button>
+                            <figcaption>Acompanhamento de motorista no turno da noite.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto tj-inteira">
+                            <button type="button" aria-label="Ampliar foto: Ação de saúde com a equipe."><img src="/static/img/trajetoria/itabirito-2026-02.webp" alt="Ação de saúde com a equipe." width="900" height="362" loading="lazy"></button>
+                            <figcaption>Ação de saúde com a equipe.</figcaption>
+                        </figure>
+                        
+                        <figure class="tj-foto tj-inteira">
+                            <button type="button" aria-label="Ampliar foto: DDS ao ar livre, no fim da tarde."><img src="/static/img/trajetoria/itabirito-2026-03.webp" alt="DDS ao ar livre, no fim da tarde." width="900" height="427" loading="lazy"></button>
+                            <figcaption>DDS ao ar livre, no fim da tarde.</figcaption>
+                        </figure>
+                        
+                    </div>
+                    
+                    <div class="tj-pag"><span>1 de 3</span><div><button type="button" class="tj-seta" data-passo="-1" aria-label="Foto anterior" disabled>‹</button><button type="button" class="tj-seta" data-passo="1" aria-label="Próxima foto">›</button></div></div>
+                    
+                </div>
+                
+                
+            </div>
+        </li>
+        
+        
+        
+        <li class="tj-marco tj-peq" id="desenvolvedor" data-cat="tec">
+            <h2 class="tj-h"><button type="button" class="tj-cab" aria-expanded="false" aria-controls="d-desenvolvedor">
+                <span class="tj-bola"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5 M16 7l5 5-5 5 M14 4l-4 16"/></svg></span>
+                <span>
+                    <span class="tj-ano">Hoje</span>
+                    <span class="tj-nome">Desenvolvedor Full Stack</span>
+                    <span class="tj-curto">As duas carreiras em uma só.</span>
+                    <span class="tj-mais">Ler mais<i></i></span>
+                </span>
+            </button></h2>
+            <div class="tj-det" id="d-desenvolvedor">
+                <p class="tj-per">Análise e Desenvolvimento de Sistemas, UniCesumar • conclusão prevista para março de 2027</p>
+                <p class="tj-cargo">Tecnologia a serviço da segurança</p>
+                <p>Entrei na faculdade de Análise e Desenvolvimento de Sistemas enquanto trabalhava na Geosol. Hoje, na reta final do curso, crio aplicativos que resolvem problemas que conheci em campo.</p>
+                
+                
+                
+                
+            </div>
+        </li>
+        
+        
+    </ol>
+
+    <p class="tj-fim">E a próxima página já está sendo escrita.</p>
+
+    <div class="tj-tela" id="tj-tela" role="dialog" aria-modal="true" aria-label="Foto ampliada" hidden>
+        <div class="tj-tela-topo"><span></span><button type="button" class="tj-seta" data-fechar aria-label="Fechar">×</button></div>
+        <div class="tj-tela-palco"><img alt=""></div>
+        <div class="tj-tela-pe"><button type="button" class="tj-seta" data-vai="-1" aria-label="Foto anterior">‹</button><p aria-live="polite"></p><button type="button" class="tj-seta" data-vai="1" aria-label="Próxima foto">›</button></div>
+    </div>
+</div>
+
+    </main>
+
+    
+
+    <footer role="contentinfo" class="rodape-site">
+        <div class="container rodape-grade">
+            <div class="rodape-marca">
+                <img src="/static/img/marca/escudo-96.webp" alt="" width="40" height="49" loading="lazy">
+                <p><strong>Marlon <span>Myaggy</span></strong><small>Segurança do Trabalho · Sistemas sob medida</small></p>
+            </div>
+            <nav class="rodape-links" aria-label="Rodapé">
+                <a href="/projetos/">Projetos</a>
+                <a href="/artigos/">Artigos</a>
+                <a href="/academia/">Academia 4.0</a>
+                <a href="/livros/">Livros</a>
+                <a href="/?orcamento=geral#contato">Solicitar orçamento</a>
+            </nav>
+            <p class="rodape-chamada">Artigos técnicos toda segunda-feira<small>gratuitos · leitura e áudio no site</small></p>
+        </div>
+        <div class="container rodape-base">
+            <p>© <span id="year"></span> Marlon Myaggy. Todos os direitos reservados.</p>
+            <button type="button" id="btn-instalar" class="btn-instalar" hidden>
+                <img src="/static/icons/icon-192.png" alt="" width="22" height="22"> Instalar app
+            </button>
+        </div>
+    </footer>
+
+    <!-- JS básico para ano no rodapé -->
+    <script>
+        (function () {
+            var y = document.getElementById('year');
+            if (y) y.textContent = new Date().getFullYear();
+        })();
+    </script>
+
+    <!-- PWA: service worker + botão "Instalar app" (só aparece quando o navegador permite) -->
+    <script>
+        (function () {
+            if ('serviceWorker' in navigator) {
+                window.addEventListener('load', function () {
+                    navigator.serviceWorker.register('/sw.js', { scope: '/' }).catch(function () {});
+                });
+            }
+            var pedido = null, btn = document.getElementById('btn-instalar');
+            window.addEventListener('beforeinstallprompt', function (e) {
+                e.preventDefault(); pedido = e; if (btn) btn.hidden = false;
+            });
+            if (btn) btn.addEventListener('click', function () {
+                if (!pedido) return;
+                pedido.prompt();
+                pedido.userChoice.finally(function () { pedido = null; btn.hidden = true; });
+            });
+            window.addEventListener('appinstalled', function () { if (btn) btn.hidden = true; });
+        })();
+    </script>
+    <script src="/static/js/trajetoria.js?v=1" defer></script>
+<script>window.MM_ESTATICO={"base": "", "form": "", "email": "tst.marlonbrito@gmail.com", "linkedin": "https://www.linkedin.com/in/marlonmyaggy", "orcamentos": {"gestao_sst": "Olá, Marlon! Tenho interesse em um orçamento para: Sistema de Gestão SST.\n\nEmpresa:\nRamo de atividade:\nTamanho (colaboradores ou veículos):\nO que preciso controlar:\nTelefone/WhatsApp:", "checklist_pwa": "Olá, Marlon! Tenho interesse em um orçamento para: Gestão de Frota (checklist veicular + controle de combustível).\n\nEmpresa:\nRamo de atividade:\nTamanho (colaboradores ou veículos):\nO que preciso controlar:\nTelefone/WhatsApp:", "dashboard_3d": "Olá, Marlon! Tenho interesse em um orçamento para: Dashboard de dados geológicos/de campo (Inteligência Geológica).\n\nEmpresa:\nRamo de atividade:\nTamanho (colaboradores ou veículos):\nO que preciso controlar:\nTelefone/WhatsApp:", "sites_ongs": "Olá, Marlon! Tenho interesse em um orçamento para: Site para ONG/associação (portal, loja virtual e doações).\n\nEmpresa:\nRamo de atividade:\nTamanho (colaboradores ou veículos):\nO que preciso controlar:\nTelefone/WhatsApp:", "geral": "Olá, Marlon! Gostaria de um orçamento para um sistema sob medida.\n\nEmpresa:\nO que preciso resolver:\nTelefone/WhatsApp:"}};</script>
+<script src="/static/js/estatico.js?v=1" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9190da19987f438aa912c3545b19a63b"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+
+</html>

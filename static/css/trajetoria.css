@@ -1,0 +1,73 @@
+/* Aba Trajetória. Tudo começa com .tj: não afeta nenhuma outra página. Cores e fontes vêm do premium.css. */
+.tj { max-width: 860px; margin: 0 auto; }
+.tj [hidden], .tj-tela[hidden] { display: none !important; }
+.tj-topo h1 { margin: 0 0 .6rem; font-size: clamp(2.4rem, 9vw, 3.8rem); line-height: 1.05; }
+.tj-topo > p:last-child { margin: 0; max-width: 36em; color: var(--texto-suave); }
+.tj button { font-family: var(--sans); color: inherit; background: none; border: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.tj-filtros { display: none; gap: .5rem; flex-wrap: wrap; margin: 1.5rem 0 0; }
+.tj-js .tj-filtros { display: flex; }
+.tj .tj-filtros button { min-height: 44px; padding: 0 1rem; border: 1px solid var(--linha-forte); border-radius: 999px; font-size: .88rem; font-weight: 500; color: var(--texto-suave); }
+.tj .tj-filtros button[aria-pressed="true"] { background: var(--ouro); border-color: var(--ouro); color: var(--v-950); font-weight: 700; }
+.tj-linha { position: relative; list-style: none; margin: 1rem 0 0; padding: 1.6rem 0 .4rem; }
+.tj-linha::before { content: ""; position: absolute; left: 46px; top: 0; bottom: 0; width: 2px; background: var(--ouro); opacity: .5; }
+.tj-marco { position: relative; padding-bottom: 1.9rem; scroll-margin-top: 130px; }
+.tj-h { margin: 0; font: inherit; letter-spacing: 0; }
+.tj .tj-cab { display: grid; grid-template-columns: 94px minmax(0, 1fr); gap: 1rem; align-items: center; width: 100%; padding: 0; text-align: left; line-height: 1.5; }
+.tj-bola { display: grid; place-items: center; width: 94px; height: 94px; overflow: hidden; border-radius: 50%; border: 3px solid var(--ouro); background: var(--v-800); box-shadow: 0 0 0 6px var(--v-925); transition: transform .2s ease, border-color .2s ease; }
+.tj-bola img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.tj-bola svg { width: 26px; height: 26px; fill: none; stroke: var(--ouro-claro); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.tj-peq .tj-bola { width: 58px; height: 58px; margin: 0 auto; border-width: 2px; }
+.tj-cab:hover .tj-bola, .tj-aberto .tj-bola { border-color: var(--ouro-claro); transform: scale(1.04); }
+.tj-ano, .tj-nome, .tj-curto { display: block; }
+.tj-ano { color: var(--ouro); font-weight: 700; font-size: .95rem; }
+.tj-nome { margin: .1rem 0 .25rem; font-family: var(--serif); font-weight: 700; font-size: 1.32rem; line-height: 1.22; color: var(--creme); }
+.tj-peq .tj-nome { font-size: 1.1rem; }
+.tj-curto { color: var(--texto-suave); font-size: .93rem; }
+.tj-mais { display: none; align-items: center; gap: .5rem; margin-top: .45rem; color: var(--ouro-claro); font-size: .85rem; font-weight: 600; }
+.tj-js .tj-mais { display: inline-flex; }
+.tj-mais i { width: 8px; height: 8px; border: solid var(--ouro-claro); border-width: 0 2px 2px 0; transform: translateY(-2px) rotate(45deg); transition: transform .2s ease; }
+.tj-aberto .tj-mais i { transform: translateY(2px) rotate(-135deg); }
+.tj-det { margin: 1.1rem 0 .4rem; padding-left: 70px; }
+.tj-js .tj-marco:not(.tj-aberto) .tj-det { display: none; }
+.tj-det > p { margin: 0 0 .7rem; }
+.tj-det > .tj-per { margin: 0; color: var(--ouro-claro); font-size: .88rem; }
+.tj-det > .tj-cargo { font-weight: 600; color: var(--creme); }
+.tj-destaque { margin: 1rem 0; padding: 1.1rem 1.2rem; border-radius: 14px; border: 1px solid var(--linha); background: var(--superficie-solida); }
+.tj-destaque h3 { margin: 0 0 .45rem; font-size: 1.18rem; line-height: 1.28; color: var(--ouro-claro); }
+.tj-destaque p { margin: 0; }
+.tj-destaque ol { margin: .8rem 0 0; padding-left: 1.3em; }
+.tj-destaque li { margin-top: .45rem; }
+.tj-destaque li::marker, .tj-pontos li::marker { color: var(--ouro); font-weight: 700; }
+.tj-pontos { margin: .9rem 0; padding-left: 1.1em; color: var(--texto-suave); }
+.tj-pontos li { margin-top: .35rem; }
+.tj-lig { margin-top: 1rem !important; }
+.tj-galeria { position: relative; margin: 1.1rem 0 0 -70px; background: var(--v-925); border-radius: 14px; }
+.tj-trilho { position: relative; display: flex; gap: 12px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; padding-bottom: 12px; scrollbar-width: thin; scrollbar-color: var(--ouro) transparent; }
+.tj-foto { flex: 0 0 min(80%, 430px); display: flex; flex-direction: column; margin: 0; overflow: hidden; scroll-snap-align: start; border-radius: 14px; background: var(--superficie-solida); }
+.tj-uma .tj-foto { flex-basis: min(100%, 560px); }
+.tj .tj-foto button { display: block; width: 100%; height: 250px; padding: 0; background: var(--v-950); }
+.tj-foto img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.tj-inteira img { object-fit: contain; }
+.tj-foto figcaption { padding: .75rem .9rem .95rem; font-size: .92rem; line-height: 1.45; color: var(--texto); }
+.tj-pag { display: none; align-items: center; justify-content: space-between; color: var(--texto-suave); font-size: .88rem; }
+.tj-js .tj-pag { display: flex; }
+.tj-pag div { display: flex; gap: .5rem; }
+.tj .tj-seta { width: 46px; height: 46px; padding: 0; border: 1px solid var(--linha-forte); border-radius: 50%; font-size: 1.3rem; line-height: 1; color: var(--ouro-claro); }
+.tj .tj-seta:disabled { opacity: .35; cursor: default; }
+.tj-virada { position: relative; margin: .5rem 0 2.4rem; padding: 1.6rem 1.4rem; border-radius: var(--raio); background: var(--ouro); color: var(--v-950); }
+.tj-virada b { display: block; margin-bottom: .5rem; font-family: var(--serif); font-size: 2.2rem; line-height: 1; color: var(--v-950); }
+.tj-virada p { margin: 0; max-width: 40em; font-weight: 500; }
+.tj-fim { margin: 1rem 0 0; font-family: var(--serif); font-size: 1.3rem; line-height: 1.35; color: var(--ouro-claro); }
+.tj-tela { position: fixed; inset: 0; z-index: 1000; display: flex; flex-direction: column; background: #030f0b; }
+.tj-tela-topo { display: flex; align-items: center; justify-content: space-between; padding: calc(8px + env(safe-area-inset-top)) 14px 0; }
+.tj-tela-palco { flex: 1; min-height: 0; display: grid; place-items: center; padding: 8px; touch-action: pan-y pinch-zoom; }
+.tj-tela-palco img { display: block; min-height: 0; max-width: 100%; max-height: 100%; object-fit: contain; }
+.tj-tela-pe { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 16px calc(16px + env(safe-area-inset-bottom)); }
+.tj-tela-pe p { flex: 1; margin: 0; text-align: center; font-size: .94rem; line-height: 1.4; }
+@media (min-width: 720px) {
+  .tj-det { padding-left: 110px; }
+  .tj-galeria { margin-left: 0; }
+  .tj .tj-foto button { height: 290px; }
+  .tj-nome { font-size: 1.5rem; }
+}
+@media (prefers-reduced-motion: reduce) { .tj * { transition: none !important; } }
